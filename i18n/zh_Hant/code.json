@@ -1,1 +1,686 @@
-{}
+{
+  "homepage.features.interfaceBinding.title": {
+    "message": "網路介面繫結"
+  },
+  "homepage.features.sourceExchange.title": {
+    "message": "來源交換"
+  },
+  "homepage.download.previous.entry.sourceforge": {
+    "message": "SourceForge"
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "{count} 個項目"
+  },
+  "homepage.features.systemTray.desc": {
+    "message": "將 aMule 最小化到系統匣，讓它在背景執行。支援 Windows、macOS 和主流 Linux 桌面環境。"
+  },
+  "homepage.features.networks.title": {
+    "message": "eD2k + Kademlia"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "標籤"
+  },
+  "theme.admonition.caution": {
+    "message": "注意"
+  },
+  "homepage.download.foot": {
+    "message": "{release}提供所有下載檔案。{distros}的套件庫也有 aMule，但版本可能較舊。"
+  },
+  "homepage.showcase.networks.title": {
+    "message": "一個用戶端，兩種網路"
+  },
+  "homepage.download.docker": {
+    "message": "伺服器和 NAS 也可使用由 aMule 團隊成員維護的{repo}。用法請參閱{guide}。"
+  },
+  "homepage.download.source.targz": {
+    "message": ".tar.gz"
+  },
+  "homepage.showcase.bandwidth.lead": {
+    "message": "自行決定 aMule 可以用多少頻寬，以及要上傳給哪些對象。"
+  },
+  "homepage.features.creditSystem.title": {
+    "message": "信用積分系統"
+  },
+  "homepage.features.languages.desc": {
+    "message": "aMule 的完整介面已翻譯成 37 種語言。介面會依語系自動切換，方便你用熟悉的語言下載和分享檔案。"
+  },
+  "homepage.showcase.networks.lead": {
+    "message": "aMule 可同時使用 eD2k 和 Kademlia，因此每次下載都能從伺服器網路及無伺服器網路的對等端取得檔案。"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "本頁內容"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "標籤："
+  },
+  "homepage.features.nativePackages.title": {
+    "message": "各平台原生套件"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "跟隨系統"
+  },
+  "homepage.download.previous.link": {
+    "message": "SourceForge"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "淺色模式"
+  },
+  "homepage.download.other.packages.title": {
+    "message": "版本發布頁與發行版套件"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "展開側欄的「{label}」分類"
+  },
+  "homepage.features.languages.title": {
+    "message": "介面支援 37 種語言"
+  },
+  "homepage.features.corruptionHandling.desc": {
+    "message": "智慧損毀處理 (ICH) 和 AICH 會自動偵測並修復下載時損毀的區塊，無須從頭下載，就能取得完整無損的檔案。"
+  },
+  "homepage.showcase.security.alt": {
+    "message": "「安全」偏好設定中的 IP 過濾選項"
+  },
+  "homepage.showcase.remote.alt": {
+    "message": "amuleapi 網頁介面中的下載清單"
+  },
+  "homepage.download.docker.repo.link": {
+    "message": "非官方 Docker 映像檔"
+  },
+  "homepage.download.title": {
+    "message": "下載"
+  },
+  "homepage.more.title": {
+    "message": "更多功能"
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "草稿頁面"
+  },
+  "homepage.download.previous.body": {
+    "message": "可在 {github} 和 {sourceforge} 找到先前發布的版本。"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "關閉"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "捲動到頁首"
+  },
+  "homepage.showcase.security.lead": {
+    "message": "用 IP 過濾封鎖不希望連線的對等端，並透過加密身分識別與 Proxy 支援保護身分。"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "較新的文章"
+  },
+  "homepage.banner.download": {
+    "message": "下載"
+  },
+  "homepage.features.proxy.desc": {
+    "message": "可透過 SOCKS4、SOCKS5 或 HTTP Proxy 連線，以保護隱私或因應網路限制。"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "收合側欄"
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "未列出的頁面"
+  },
+  "homepage.features.ipFiltering.title": {
+    "message": "IP 過濾"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "找不到符合的文件"
+  },
+  "homepage.download.linux.static.label": {
+    "message": "靜態連結執行檔 (.tar.gz)"
+  },
+  "homepage.showcase.search.lead": {
+    "message": "一次搜尋 eD2k 伺服器和 Kad 網路，就能將找到的檔案直接加入下載佇列。"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "查看所有結果"
+  },
+  "homepage.download.arch.x64": {
+    "message": "x64"
+  },
+  "theme.blog.tagTitle": {
+    "message": "「{tagName}」標籤下有 {nPosts}"
+  },
+  "homepage.showcase.search.alt": {
+    "message": "顯示搜尋結果的「搜尋」分頁"
+  },
+  "homepage.showcase.integrity.title": {
+    "message": "安心下載"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "將程式碼複製到剪貼簿"
+  },
+  "homepage.features.endgame.title": {
+    "message": "終局模式"
+  },
+  "theme.NotFound.p2": {
+    "message": "請聯絡提供原連結的網站管理者，告知對方這個連結已失效。"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "導覽標記"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "關閉導覽列"
+  },
+  "homepage.features.encryptedRemote.desc": {
+    "message": "遠端介面與核心程式之間的連線會加密。全新安裝預設只接受來自本機的連線，登入失敗後會限制重試頻率。"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "這個頁面發生錯誤。"
+  },
+  "homepage.download.macos.dmg.label": {
+    "message": "磁碟映像檔 (.dmg)"
+  },
+  "homepage.download.install.link": {
+    "message": "快速入門指南"
+  },
+  "homepage.download.linux.platform": {
+    "message": "glibc ≥ 2.35 · x64 · ARM64"
+  },
+  "homepage.download.pageDescription": {
+    "message": "下載適用於 Windows、macOS 或 Linux 的 aMule，也可以自行從原始碼建置。"
+  },
+  "homepage.features.preview.title": {
+    "message": "下載時預覽"
+  },
+  "homepage.showcase.search.title": {
+    "message": "找到你要的檔案"
+  },
+  "homepage.download.next.title": {
+    "message": "下一步"
+  },
+  "theme.SearchBar.label": {
+    "message": "搜尋"
+  },
+  "homepage.features.folderRescan.desc": {
+    "message": "aMule 會監看分享資料夾和下載完成資料夾，自動找出新增、變更或移除的檔案。檔案有變動時，無須手動重新載入。"
+  },
+  "homepage.download.compile.link": {
+    "message": "編譯指南"
+  },
+  "homepage.showcase.remote.title": {
+    "message": "隨時隨地遠端控制"
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "查看「{context}」中的所有結果"
+  },
+  "theme.admonition.warning": {
+    "message": "警告"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "部落格近期文章導覽"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "搜尋文件"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "{byUser}最後更新{atDate}"
+  },
+  "homepage.features.messaging.desc": {
+    "message": "可直接傳訊息給其他 aMule 使用者，也可以將經常一起分享檔案的人加入好友清單，方便保持聯繫。"
+  },
+  "homepage.cta.title": {
+    "message": "準備好開始了嗎？"
+  },
+  "homepage.features.networks.desc": {
+    "message": "可同時連線到傳統的 eD2k 伺服器網路和無須伺服器的 Kademlia DHT，以接觸更多使用者，也更容易找到可下載的檔案。"
+  },
+  "homepage.features.categories.desc": {
+    "message": "將下載項目分門別類，為各分類自訂儲存路徑和優先等級。設定好各分類的規則，就能自動整理下載的檔案。"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "切換導覽列"
+  },
+  "homepage.cta.text": {
+    "message": "下載適合你使用平台的 aMule，然後照著快速入門指南下載第一個檔案。"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": " 於 {date}"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "作者"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "較新的文章"
+  },
+  "homepage.features.preview.desc": {
+    "message": "檔案下載完成前，就能先播放影片或音訊。相容於 MPlayer、VLC 等媒體播放器。"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "展開側欄"
+  },
+  "theme.docs.paginator.next": {
+    "message": "下一頁"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName}的文章（{nPosts}）"
+  },
+  "homepage.features.docsLink": {
+    "message": "瀏覽完整文件 →"
+  },
+  "homepage.banner.changelog": {
+    "message": "版本變更記錄 →"
+  },
+  "homepage.features.bandwidthControl.title": {
+    "message": "頻寬控制"
+  },
+  "homepage.features.systemTray.title": {
+    "message": "系統匣"
+  },
+  "homepage.features.daemon.desc": {
+    "message": "可在伺服器、NAS 或 VPS 上將 aMule 當作輕量的背景服務 (amuled) 執行，無須圖形介面。"
+  },
+  "homepage.features.secureIdentification.title": {
+    "message": "安全身分識別"
+  },
+  "homepage.download.foot.link": {
+    "message": "最新版本頁面"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "深色模式"
+  },
+  "homepage.download.linux.os": {
+    "message": "Linux"
+  },
+  "homepage.hero.cta.download": {
+    "message": "下載"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "這個頁面是草稿，只會在開發環境顯示，正式建置時會排除。"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "主要導覽"
+  },
+  "homepage.showcase.integrity.alt": {
+    "message": "「下載」分頁中的各檔案下載進度"
+  },
+  "homepage.features.folderRescan.title": {
+    "message": "自動重新掃描資料夾"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "閱讀「{title}」全文"
+  },
+  "homepage.hero.mobile.alt": {
+    "message": "智慧型手機上的 amuleapi 網頁介面"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "所有範圍"
+  },
+  "homepage.features.proxy.title": {
+    "message": "支援 Proxy"
+  },
+  "homepage.features.remoteInterfaces.title": {
+    "message": "遠端控制介面"
+  },
+  "homepage.banner.text": {
+    "message": "aMule {version} 已發布，可立即{download}或查看{changelog}"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "切換深色與淺色模式（目前：{mode}）"
+  },
+  "homepage.download.install": {
+    "message": "{install}涵蓋所有平台。想完成初始設定並下載第一個檔案，可以依照{quickstart}操作。"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "再試一次"
+  },
+  "homepage.features.ed2kLinks.desc": {
+    "message": "在瀏覽器點選 ed2k:// 或 magnet: 連結，或開啟 .emulecollection 集合檔，即可開始下載。aMule 會在 Windows、macOS、Linux 和 BSD 上註冊為開啟這些連結或檔案的程式。"
+  },
+  "homepage.features.emuleCompatible.title": {
+    "message": "相容於 eMule"
+  },
+  "homepage.download.other.docker.title": {
+    "message": "Docker"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "版本"
+  },
+  "homepage.download.compile": {
+    "message": "如需從原始碼建置 aMule，請參閱{link}。"
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "這是 {siteTitle} {versionLabel} 的文件。這個版本已停止積極維護。"
+  },
+  "homepage.features.remoteInterfaces.desc": {
+    "message": "可以從任何地方控制 aMule。可使用圖形介面的遠端控制程式 (amulegui)、提供 REST API 與新版網頁介面的 amuleapi、命令列工具 (amulecmd)，或舊版網頁介面 (amuleweb)。"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "首頁"
+  },
+  "homepage.tagline": {
+    "message": "相容於 eMule 的跨平台 eD2k/Kad 用戶端"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "部落格清單導覽"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "這位作者還沒有發表文章。"
+  },
+  "homepage.features.corruptionHandling.title": {
+    "message": "修復損毀資料"
+  },
+  "homepage.showcase.networks.alt": {
+    "message": "「網路」分頁中的 eD2k 伺服器清單"
+  },
+  "homepage.features.categories.title": {
+    "message": "下載分類"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "文件頁面導覽"
+  },
+  "theme.blog.post.plurals": {
+    "message": "{count} 篇文章"
+  },
+  "homepage.features.creditSystem.desc": {
+    "message": "內建的信用積分系統會獎勵經常上傳的使用者。分享得越多，積分就越高，有助於加快下載。"
+  },
+  "homepage.hero.screenshot.alt": {
+    "message": "aMule 的「下載」分頁"
+  },
+  "theme.admonition.note": {
+    "message": "備註"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "部落格文章導覽"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "展開側欄"
+  },
+  "homepage.features.powerShare.desc": {
+    "message": "讓你發布的檔案在上傳佇列中享有最高優先等級，盡快在網路上傳開，適合分享新內容。eMule 將這項功能稱為 PowerShare。"
+  },
+  "homepage.features.openSource.desc": {
+    "message": "採用 GPL-2.0 授權，沒有遙測、廣告或廠商綁定。資料由你掌握，原始碼也開放檢閱與貢獻。"
+  },
+  "homepage.download.windows.os": {
+    "message": "Windows"
+  },
+  "homepage.description": {
+    "message": "aMule 是免費的跨平台 eD2k/Kad 用戶端，相容於 eMule，支援 Windows、macOS 和 Linux。"
+  },
+  "homepage.download.previous.title": {
+    "message": "舊版下載"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": " 由 {user}"
+  },
+  "homepage.features.ipFiltering.desc": {
+    "message": "使用標準 IP 過濾清單封鎖不需要的 IP 位址，阻擋騷擾、惡意或監看網路的對等端連線到你的用戶端。"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "這個頁面未列出。搜尋引擎不會將它加入索引，只有持有直接連結的人才能瀏覽。"
+  },
+  "theme.blog.archive.description": {
+    "message": "文章彙整"
+  },
+  "homepage.download.macos.platform": {
+    "message": "macOS 11.0+ · Apple Silicon · Intel"
+  },
+  "homepage.features.slotAllocation.title": {
+    "message": "上傳名額分配"
+  },
+  "homepage.features.bandwidthControl.desc": {
+    "message": "透過權杖桶機制精準限制上傳和下載速度。平時可設定上限，避免 aMule 占滿網路頻寬，離開時也可以讓它全速傳輸。"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "「{tagName}」標籤下有 {nDocsTagged}"
+  },
+  "homepage.features.compressedTransfers.desc": {
+    "message": "透過 zlib 壓縮檔案資料和與伺服器往來的訊息，減少傳輸可壓縮檔案所需的頻寬，也能降低 eD2k 伺服器的負載。"
+  },
+  "homepage.features.emuleCompatible.desc": {
+    "message": "通訊協定與 eMule 及所有 *Mule 用戶端完全相容。可和它們透過相同來源分享檔案、連線到相同的伺服器，也能開啟標準的 ed2k:// 連結。"
+  },
+  "theme.admonition.tip": {
+    "message": "提示"
+  },
+  "theme.admonition.danger": {
+    "message": "危險"
+  },
+  "homepage.download.windows.installer.label": {
+    "message": "安裝程式 (.exe)"
+  },
+  "homepage.features.appearance.desc": {
+    "message": "介面會跟隨系統的淺色或深色主題，圖示在高解析度螢幕上也清晰顯示。"
+  },
+  "homepage.features.openSource.title": {
+    "message": "自由開源"
+  },
+  "homepage.hero.logo.alt": {
+    "message": "aMule 標誌"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← 返回主選單"
+  },
+  "homepage.download.source.platform": {
+    "message": "自行建置"
+  },
+  "homepage.download.docker.guide.link": {
+    "message": "安裝指南的 Docker 章節"
+  },
+  "homepage.download.windows.portable.label": {
+    "message": "免安裝版 (.zip)"
+  },
+  "homepage.features.powerShare.title": {
+    "message": "發布優先"
+  },
+  "homepage.showcase.security.title": {
+    "message": "內建安全與隱私功能"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "較舊的文章"
+  },
+  "homepage.features.verifyLocalData.title": {
+    "message": "驗證本機資料"
+  },
+  "homepage.download.static": {
+    "message": "{link}無須圖形介面，內含 {amuled}、{amuleapi} (REST API 與網頁介面) 和 {amulecmd}，無須共用程式庫。"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "文件側欄"
+  },
+  "homepage.features.messaging.title": {
+    "message": "訊息與好友"
+  },
+  "theme.blog.archive.title": {
+    "message": "文章彙整"
+  },
+  "homepage.whatisamule.p1": {
+    "message": "aMule 是免費、採用 GPL 授權的 P2P 檔案分享用戶端，支援 {ed2k} 和 {kad} 網路。它相容於 eMule，可在 Windows、macOS 和 Linux 上原生執行。各平台採用相同的磁碟資料格式與通訊協定，並各自提供原生執行檔。"
+  },
+  "homepage.features.endgame.desc": {
+    "message": "快下載完時，aMule 會改由較快的來源傳送還在等慢速來源的區塊，避免檔案因為單一慢速對等端而卡在 99%。"
+  },
+  "homepage.download.macos.os": {
+    "message": "macOS"
+  },
+  "homepage.features.sourceExchange.desc": {
+    "message": "與已連線的對等端自動交換來源清單，找出更多下載來源，省去反覆查詢伺服器的步驟。"
+  },
+  "homepage.download.linux.appimage.label": {
+    "message": "AppImage"
+  },
+  "homepage.features.verifyLocalData.desc": {
+    "message": "需要時可以重新計算分享檔案的雜湊值，確認磁碟上的資料依然完好。"
+  },
+  "homepage.showcase.bandwidth.alt": {
+    "message": "「統計」分頁中的下載速度圖表"
+  },
+  "homepage.showcase.bandwidth.title": {
+    "message": "自行分配頻寬"
+  },
+  "homepage.download.linux.flatpak.label": {
+    "message": "Flatpak"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "查看所有作者"
+  },
+  "homepage.features.slotAllocation.desc": {
+    "message": "可設定同時上傳給多少個用戶端，以及每個上傳名額的目標頻寬，更精準地分配上傳頻寬。"
+  },
+  "homepage.download.macos.dmg.arch": {
+    "message": "Universal2"
+  },
+  "homepage.features.compressedTransfers.title": {
+    "message": "壓縮傳輸"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "收合下拉選單"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "語言"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "找到 {count} 篇文件"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "複製"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "{count} 篇文件"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "查看「{context}」以外的所有結果"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "較舊的文章"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "查看所有標籤"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "這是 {siteTitle} 尚未發布的 {versionLabel} 版文件。"
+  },
+  "homepage.download.install.guide.link": {
+    "message": "安裝指南"
+  },
+  "homepage.download.previous.entry.github": {
+    "message": "GitHub"
+  },
+  "theme.NotFound.p1": {
+    "message": "找不到你要的內容。"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "「{query}」的搜尋結果"
+  },
+  "homepage.download.static.link": {
+    "message": "Linux 靜態連結執行檔"
+  },
+  "theme.blog.post.readMore": {
+    "message": "閱讀全文"
+  },
+  "homepage.features.search.title": {
+    "message": "進階搜尋"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "已複製"
+  },
+  "homepage.features.daemon.title": {
+    "message": "aMule 背景服務"
+  },
+  "homepage.features.ed2kLinks.title": {
+    "message": "一鍵開啟下載連結"
+  },
+  "homepage.features.encryptedRemote.title": {
+    "message": "加密遠端控制"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "切換自動換行"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "收合側欄的「{label}」分類"
+  },
+  "homepage.download.windows.platform": {
+    "message": "Windows 10 / 11 · x64 · ARM64"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "收合側欄"
+  },
+  "homepage.features.interfaceBinding.desc": {
+    "message": "讓 aMule 的流量固定使用指定的網路介面，例如 VPN。只要該介面仍存在，流量就不會走預設路由 (BSD 不支援)。"
+  },
+  "homepage.download.version.date": {
+    "message": "發布於 {date}"
+  },
+  "homepage.download.distros.link": {
+    "message": "主流 Linux 發行版"
+  },
+  "theme.admonition.info": {
+    "message": "資訊"
+  },
+  "homepage.download.source.os": {
+    "message": "原始碼"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "跳到主要內容"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "沒有搜尋結果"
+  },
+  "homepage.features.secureIdentification.desc": {
+    "message": "透過加密技術驗證使用者身分，防止網路上的其他對等端竊取或冒用你的用戶端雜湊值。"
+  },
+  "homepage.download.version.changelog": {
+    "message": "版本變更記錄"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "前往「{heading}」的連結"
+  },
+  "homepage.hero.cta.quickstart": {
+    "message": "快速入門"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "如需最新的文件，請參閱{latestVersionLink}（{versionLabel}）。"
+  },
+  "homepage.features.appearance.title": {
+    "message": "淺色與深色外觀"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "版本：{versionLabel}"
+  },
+  "homepage.download.other.title": {
+    "message": "取得 aMule 的其他方式"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "最新版本"
+  },
+  "theme.common.editThisPage": {
+    "message": "編輯此頁"
+  },
+  "homepage.download.arch.arm64": {
+    "message": "ARM64"
+  },
+  "homepage.features.search.desc": {
+    "message": "可在目前連線或所有 eD2k 伺服器，以及 Kademlia 節點上搜尋。可依檔案類型、大小和可用性篩選，並支援布林運算子 (AND、OR、NOT)。"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(在新分頁開啟)"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "展開下拉選單"
+  },
+  "homepage.showcase.integrity.lead": {
+    "message": "每個區塊都會計算並驗證雜湊值，發現資料損毀時會自動重新下載。"
+  },
+  "homepage.features.nativePackages.desc": {
+    "message": "Windows 提供安裝程式和免安裝版 .zip，macOS 提供 Universal2 .dmg，Linux 提供 AppImage 和 Flatpak，涵蓋 x64 和 ARM64。Linux 伺服器還可使用完全靜態連結、無圖形介面的執行檔。"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "上一頁"
+  },
+  "homepage.download.previous.github.link": {
+    "message": "GitHub"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "閱讀時間約 {readingTime} 分鐘"
+  },
+  "theme.NotFound.title": {
+    "message": "找不到網頁"
+  },
+  "homepage.showcase.remote.lead": {
+    "message": "在伺服器或 NAS 上執行 aMule，就能透過桌面程式、瀏覽器或手機管理。"
+  }
+}

@@ -1,1 +1,11 @@
-{}
+{
+  "title": {
+    "message": "部落格"
+  },
+  "description": {
+    "message": "aMule 專案的最新消息與公告。"
+  },
+  "sidebar.title": {
+    "message": "近期文章"
+  }
+}
