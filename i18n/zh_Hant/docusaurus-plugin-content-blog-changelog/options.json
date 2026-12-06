@@ -1,1 +1,11 @@
-{}
+{
+  "title": {
+    "message": "版本變更記錄"
+  },
+  "description": {
+    "message": "查看 aMule 各版本的發布說明，了解新功能、改進項目與錯誤修正。"
+  },
+  "sidebar.title": {
+    "message": "版本"
+  }
+}

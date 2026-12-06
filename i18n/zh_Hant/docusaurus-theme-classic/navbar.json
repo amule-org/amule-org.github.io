@@ -1,1 +1,26 @@
-{}
+{
+  "title": {
+    "message": "aMule"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub"
+  },
+  "item.label.Changelog": {
+    "message": "版本變更記錄"
+  },
+  "item.label.Blog": {
+    "message": "部落格"
+  },
+  "item.label.Documentation": {
+    "message": "文件"
+  },
+  "item.label.Download": {
+    "message": "下載"
+  },
+  "item.label.Discussions": {
+    "message": "討論區"
+  },
+  "logo.alt": {
+    "message": "aMule 標誌"
+  }
+}

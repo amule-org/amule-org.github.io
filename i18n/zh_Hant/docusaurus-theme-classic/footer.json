@@ -1,1 +1,17 @@
-{}
+{
+  "link.item.label.Blog RSS": {
+    "message": "部落格 RSS"
+  },
+  "link.item.label.Releases": {
+    "message": "發布版本"
+  },
+  "link.item.label.Changelog RSS": {
+    "message": "版本變更記錄 RSS"
+  },
+  "copyright": {
+    "message": "aMule 是依 GNU GPL v2 發布的自由軟體。aMule 開發者無法控制其他對等端透過 eD2k/Kad 傳輸的內容，也無須為第三方侵害著作權或其他違法行為負責。請負責任地分享。"
+  },
+  "link.item.label.Source code": {
+    "message": "原始碼"
+  }
+}
