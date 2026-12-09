@@ -905,14 +905,6 @@
     "message": "Next steps",
     "description": "Heading of the box on the download page pointing to the installation and quick-start guides"
   },
-  "homepage.download.linux.apt.label": {
-    "message": "APT repository",
-    "description": "Label for the official Linux APT repository on the download page"
-  },
-  "homepage.download.linux.apt.distros": {
-    "message": "Debian, Ubuntu",
-    "description": "Button text on the download page linking to the APT repository setup; Debian and Ubuntu are distribution names"
-  },
   "homepage.download.apt.link": {
     "message": "official APT repository",
     "description": "Link text for the official APT repository on the download page"

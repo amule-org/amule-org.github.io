@@ -129,15 +129,6 @@ const DOWNLOAD_OSES: DownloadOs[] = [
           {arch: ARCH_ARM64, href: `${ASSET_BASE}/aMule-${LATEST_VERSION}-Linux-arm64-static.tar.gz`},
         ],
       },
-      {
-        label: <Translate id="homepage.download.linux.apt.label" description="Label for the official Linux APT repository on the download page">APT repository</Translate>,
-        files: [
-          {
-            arch: <Translate id="homepage.download.linux.apt.distros" description="Button text on the download page linking to the APT repository setup; Debian and Ubuntu are distribution names">Debian, Ubuntu</Translate>,
-            href: '/docs/manual/installation#apt-repository-debian-and-ubuntu',
-          },
-        ],
-      },
     ],
     note: (
       <Translate
