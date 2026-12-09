@@ -21,7 +21,7 @@ The project publishes **official pre-built binaries** only for Windows, macOS an
 | FreeBSD | x86\_64, ARM64 | [System package or Ports](#freebsd) |
 | OpenBSD | x86\_64 | [System package](#openbsd) |
 
-Additionally, an [unofficial Docker image](#docker) runs aMule on any platform with a container runtime, and an [experimental Android app](#android) is available.
+Additionally, an [unofficial Docker image](#docker) runs aMule on any platform with a container runtime, and an [unofficial Android app](#android) is available.
 
 ## Downloads
 
@@ -389,9 +389,14 @@ make install clean
 
 ## Android
 
-There is no official aMule for Android. [aMule for Android](https://github.com/XG-DL/amule-android-preview) is an **unofficial, experimental** app that runs [`amuled`](../interfaces/amuled.md) and [`amuleapi`](../interfaces/amuleapi/index.md) on ARM64 phones, with the [Web UI](../interfaces/amuleapi/web-ui.md) or a native Android interface. It is an independent project in an early preview stage, so expect bugs and missing features; report issues on its [own issue tracker](https://github.com/XG-DL/amule-android-preview/issues).
+There is no official aMule for Android. [aMule for Android](https://github.com/XG-DL/amule-android) is an **unofficial** app with a native Android interface. It has two modes:
 
-To control an existing aMule from your phone instead, open its [Web UI](../interfaces/amuleapi/web-ui.md) in the phone's browser.
+- **Local** (default): runs [`amuled`](../interfaces/amuled.md) and [`amuleapi`](../interfaces/amuleapi/index.md) on the phone. Completed downloads are saved to `Downloads/aMule/Complete/`.
+- **Remote**: controls an aMule running on another machine over the encrypted [External Connections (EC) protocol](../interfaces/index.md#external-connections-ec-protocol). The remote core must accept external connections with an EC password set, and its EC port (4712 by default) must be reachable from the phone.
+
+It requires an ARM64 device with Android 13 or newer and is installed from the APK on its [releases page](https://github.com/XG-DL/amule-android/releases). It is an independent project, not maintained by the aMule Team, so expect bugs and missing features; report issues on its [own issue tracker](https://github.com/XG-DL/amule-android/issues).
+
+To control an existing aMule from your phone without installing an app, run [`amuleapi`](../interfaces/amuleapi/index.md) next to it and open its [Web UI](../interfaces/amuleapi/web-ui.md) in the phone's browser.
 
 ## Docker
 
