@@ -129,6 +129,15 @@ const DOWNLOAD_OSES: DownloadOs[] = [
           {arch: ARCH_ARM64, href: `${ASSET_BASE}/aMule-${LATEST_VERSION}-Linux-arm64-static.tar.gz`},
         ],
       },
+      {
+        label: <Translate id="homepage.download.linux.apt.label" description="Label for the official Linux APT repository on the download page">APT repository</Translate>,
+        files: [
+          {
+            arch: <Translate id="homepage.download.linux.apt.distros" description="Button text on the download page linking to the APT repository setup; Debian and Ubuntu are distribution names">Debian, Ubuntu</Translate>,
+            href: '/docs/manual/installation#apt-repository-debian-and-ubuntu',
+          },
+        ],
+      },
     ],
     note: (
       <Translate
@@ -281,11 +290,16 @@ export default function DownloadPage(): React.JSX.Element {
               <p className={styles.otherText}>
                 <Translate
                   id="homepage.download.foot"
-                  description="Text of the download page card about the release page and Linux distribution packages; {release} and {distros} are links"
+                  description="Text of the download page card about the release page and Linux distribution packages; {release}, {apt} and {distros} are links"
                   values={{
                     release: (
                       <Link to={RELEASES_URL}>
                         <Translate id="homepage.download.foot.link" description="Link text for the latest release page on the download page">latest release page</Translate>
+                      </Link>
+                    ),
+                    apt: (
+                      <Link to="/docs/manual/installation#apt-repository-debian-and-ubuntu">
+                        <Translate id="homepage.download.apt.link" description="Link text for the official APT repository on the download page">official APT repository</Translate>
                       </Link>
                     ),
                     distros: (
@@ -295,7 +309,7 @@ export default function DownloadPage(): React.JSX.Element {
                     ),
                   }}
                 >
-                  {'All artifacts are available on the {release}. aMule is also available in the repositories of the {distros}, though the packages may be outdated.'}
+                  {'All artifacts are available on the {release}. On Debian and Ubuntu, the {apt} has the latest release. aMule is also available in the repositories of the {distros}, though the packages may be outdated.'}
                 </Translate>
               </p>
             </div>
