@@ -17,7 +17,7 @@ The project publishes **official pre-built binaries** only for Windows, macOS an
 |---|---|---|
 | Windows | x64, ARM64 | [Official installer or portable build](#windows) |
 | macOS | Apple Silicon, Intel | [Official `.dmg`](#macos) |
-| Linux | x64, ARM64 (more in the APT repository) | [Official AppImage, Flatpak or APT repository](#linux), or distribution package |
+| Linux | x64, ARM64 | [Official AppImage, Flatpak or APT repository](#linux), or distribution package |
 | FreeBSD | x86\_64, ARM64 | [System package or Ports](#freebsd) |
 | OpenBSD | x86\_64 | [System package](#openbsd) |
 
@@ -338,7 +338,7 @@ The package names match those of Debian and Ubuntu, so they upgrade a distributi
 
 **Nightly builds** of the development version are published in a separate repository, `amule-org/amule-nightly`, which keeps the newest 14 builds. To use it, replace `amule-org/amule` with `amule-org/amule-nightly` and `amule-org-amule` with `amule-org-amule-nightly` in the commands above.
 
-**Raspberry Pi:** the 64-bit Raspberry Pi OS works as is. The 32-bit one identifies itself as Raspbian, so request the Debian packages with `sudo -E distro=debian bash` in the setup script, or with `distro=debian` in the `config.deb.txt` URL. These armhf packages need an ARMv7 CPU or newer: Pi 2, 3, 4, 5 or Zero 2 W.
+**Derivative distributions** (Linux Mint, Pop!\_OS, 32-bit Raspberry Pi OS, …): the repository has no packages under their name, so `apt` silently installs the distribution's outdated version. Pass the Debian or Ubuntu release they are based on, e.g. `sudo -E distro=ubuntu codename=noble bash` in the setup script, or `distro=ubuntu&codename=noble` in the `config.deb.txt` URL. Ubuntu-based distributions list it as `UBUNTU_CODENAME` in `/etc/os-release`; 32-bit Raspberry Pi OS only needs `distro=debian`, and its armhf packages need an ARMv7 CPU or newer (Pi 2, 3, 4, 5 or Zero 2 W). The 64-bit Raspberry Pi OS works as is.
 
 ### Distribution Packages
 
