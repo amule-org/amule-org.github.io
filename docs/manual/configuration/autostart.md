@@ -38,4 +38,4 @@ The [Flatpak](../installation/index.md#flatpak) registers autostart through the 
 
 ## Running `amuled` as a Service
 
-The autostart entry only runs when you log in to a desktop session. To run the daemon on a server — at boot, without a logged-in user, and restarted if it fails — use the system's service manager. aMule does not ship service files, but many distributions package one (for example Debian/Ubuntu's `amule-daemon`, but not the one from the [aMule APT repository](../installation/index.md#apt-repository-debian-and-ubuntu)); see [`amuled` → Running as a System Service](../interfaces/amuled.md#running-as-a-system-service) for systemd and OpenRC examples.
+The autostart entry only runs when you log in to a desktop session. To run the daemon on a server — at boot, without a logged-in user, and restarted if it fails — use the system's service manager. aMule does not ship service files, but many distributions package one (for example Debian/Ubuntu's `amule-daemon`); see [`amuled` → Running as a System Service](../interfaces/amuled.md#running-as-a-system-service) for systemd and OpenRC examples.
