@@ -17,7 +17,7 @@ The project publishes **official pre-built binaries** only for Windows, macOS an
 |---|---|---|
 | Windows | x64, ARM64 | [Official installer or portable build](#windows) |
 | macOS | Apple Silicon, Intel | [Official `.dmg`](#macos) |
-| Linux | x64, ARM64 | [Official AppImage or Flatpak](#linux), or distribution package |
+| Linux | x64, ARM64 (more in the APT repository) | [Official AppImage, Flatpak or APT repository](#linux), or distribution package |
 | FreeBSD | x86\_64, ARM64 | [System package or Ports](#freebsd) |
 | OpenBSD | x86\_64 | [System package](#openbsd) |
 
@@ -41,7 +41,7 @@ The latest release is available on the [Downloads](/download) page, which links 
 - `aMule-<version>-src.tar.gz` — official source bundle (preferred over GitHub's auto-generated "Source code" archive; ships pre-rendered man pages)
 - **Source code** (`<version>.tar.gz` and `<version>.zip`) — automatically attached by GitHub to every release.
 
-Every official pre-built package bundles the **complete set of aMule executables**: the interface clients [`amule`](../interfaces/gui/amule.md), [`amuled`](../interfaces/amuled.md), [`amulegui`](../interfaces/gui/amulegui.md), [`amuleapi`](../interfaces/amuleapi/index.md), [`amulecmd`](../interfaces/amulecmd.md) and [`amuleweb`](../interfaces/amuleweb.md), plus the standalone [utilities](../utilities/index.md) `ed2k`, `alc`, `alcc`, `wxcas` and `cas`. Each platform section below covers how to launch a specific component. (Distribution packages may instead split these across several packages, and the Linux [static binaries](#static-binaries) archive is a headless-only exception — it ships just `amuled`, `amuleapi` and `amulecmd`.)
+Every release artifact bundles the **complete set of aMule executables**: the interface clients [`amule`](../interfaces/gui/amule.md), [`amuled`](../interfaces/amuled.md), [`amulegui`](../interfaces/gui/amulegui.md), [`amuleapi`](../interfaces/amuleapi/index.md), [`amulecmd`](../interfaces/amulecmd.md) and [`amuleweb`](../interfaces/amuleweb.md), plus the standalone [utilities](../utilities/index.md) `ed2k`, `alc`, `alcc`, `wxcas` and `cas`. Each platform section below covers how to launch a specific component. (The [APT repository](#apt-repository-debian-and-ubuntu) and distribution packages instead split these across several packages, and the Linux [static binaries](#static-binaries) archive is a headless-only exception — it ships just `amuled`, `amuleapi` and `amulecmd`.)
 
 ## Windows
 
@@ -151,7 +151,7 @@ The [Web UI](../interfaces/amuleapi/web-ui.md) assets served by `amuleapi` are i
 
 ## Linux
 
-Linux users can install aMule through four methods: an **AppImage** (self-contained portable binary), a **Flatpak** (sandboxed package), **static binaries** (a fully static, dependency-free headless build), or a **distribution package** installed via the system package manager. For headless server setups, see also the static binaries below and the unofficial [Docker image](#docker).
+Linux users can install aMule through five methods: an **AppImage** (self-contained portable binary), a **Flatpak** (sandboxed package), **static binaries** (a fully static, dependency-free headless build), the official **APT repository** (Debian and Ubuntu), or a **distribution package** installed via the system package manager. For headless server setups, see also the static binaries below and the unofficial [Docker image](#docker).
 
 ### AppImage
 
@@ -295,11 +295,58 @@ See [`amuled` → Configuration](../interfaces/amuled.md#configuration) to set u
 
 The archive extracts to a single `aMule-<version>-Linux-x64-static/` folder containing the `amuled`, `amuleapi` and `amulecmd` binaries (plus the `amuleapi-static/` folder with the bundled Web UI assets, and the license notices). Nothing is installed system-wide; to uninstall, delete the folder. HTTPS downloads (IP filter, [IP2Country](../configuration/ip2country.md) database, server lists) use the host's CA certificate bundle, so install your distribution's `ca-certificates` package on minimal systems.
 
+### APT repository (Debian and Ubuntu)
+
+The aMule Team publishes `.deb` packages of every release in an APT repository hosted on [Cloudsmith](https://cloudsmith.io/~amule-org/repos/amule/). Once it is set up, `apt upgrade` installs new releases.
+
+| Distribution | Architectures |
+|---|---|
+| Debian 13 (Trixie) | amd64, arm64, armhf, i386, ppc64el, riscv64, s390x |
+| Debian 12 (Bookworm) | amd64, arm64, armhf (no 3.2.0 build; from the next release), i386, ppc64el |
+| Ubuntu 24.04, 26.04 and 26.10 | amd64, arm64, armhf, ppc64el, riscv64, s390x |
+| Ubuntu 22.04 | amd64, arm64, armhf, ppc64el |
+
+Add the repository with Cloudsmith's setup script, then install aMule:
+
+```sh
+curl -1sLf 'https://dl.cloudsmith.io/public/amule-org/amule/setup.deb.sh' | sudo -E bash
+sudo apt install amule
+```
+
+To add it by hand instead of running a script as root:
+
+```sh
+sudo apt install curl gpg
+. /etc/os-release
+curl -1sLf 'https://dl.cloudsmith.io/public/amule-org/amule/gpg.key' | sudo gpg --dearmor -o /usr/share/keyrings/amule-org-amule-archive-keyring.gpg
+curl -1sLf "https://dl.cloudsmith.io/public/amule-org/amule/config.deb.txt?distro=${ID}&codename=${VERSION_CODENAME}" | sudo tee /etc/apt/sources.list.d/amule-org-amule.list
+sudo apt update
+sudo apt install amule
+```
+
+| Package | Contents |
+|---|---|
+| `amule` | [`amule`](../interfaces/gui/amule.md), the GUI client |
+| `amule-daemon` | [`amuled`](../interfaces/amuled.md) and [`amuleapi`](../interfaces/amuleapi/index.md) |
+| `amule-utils` | [`amulecmd`](../interfaces/amulecmd.md), `ed2k`, `cas` and `alcc` |
+| `amule-utils-gui` | [`amulegui`](../interfaces/gui/amulegui.md), `wxcas` and `alc` |
+| `amule-common` | Shared files, installed with any of the above |
+
+For example, a headless server needs `sudo apt install amule-daemon amule-utils`.
+
+The package names match those of Debian and Ubuntu, so they upgrade a distribution install in place. Unlike those packages, they include no [`amuleweb`](../interfaces/amuleweb.md) (replaced by `amuleapi`) and no init script: upgrading `amule-daemon` removes `/etc/init.d/amule-daemon` and `/etc/default/amule-daemon` (a modified copy is kept with a `.dpkg-bak` suffix). To start `amuled` at boot, use a [systemd unit](../interfaces/amuled.md#systemd-modern-linux).
+
+**Nightly builds** of the development version are published in a separate repository, `amule-org/amule-nightly`, which keeps the newest 14 builds. To use it, replace `amule-org/amule` with `amule-org/amule-nightly` and `amule-org-amule` with `amule-org-amule-nightly` in the commands above.
+
+**Raspberry Pi:** the 64-bit Raspberry Pi OS works as is. The 32-bit one identifies itself as Raspbian, so request the Debian packages with `sudo -E distro=debian bash` in the setup script, or with `distro=debian` in the `config.deb.txt` URL. These armhf packages need an ARMv7 CPU or newer: Pi 2, 3, 4, 5 or Zero 2 W.
+
 ### Distribution Packages
 
-Many Linux distributions include aMule in their official repositories. The version may lag behind the latest release. To get the most recent version, use the AppImage or Flatpak.
+Many Linux distributions include aMule in their official repositories. The version may lag behind the latest release. To get the most recent version, use the AppImage, the Flatpak or, on Debian and Ubuntu, the [APT repository](#apt-repository-debian-and-ubuntu).
 
 #### Debian and Ubuntu
+
+These packages are outdated. The [APT repository](#apt-repository-debian-and-ubuntu) has the latest release under the same package names.
 
 ```sh
 sudo apt update
@@ -309,7 +356,7 @@ sudo apt install amule
 To also install the daemon, WebUI, and command-line client:
 
 ```sh
-sudo apt install amule amule-daemon amule-utils amuleapi
+sudo apt install amule amule-daemon amule-utils
 ```
 
 #### Fedora

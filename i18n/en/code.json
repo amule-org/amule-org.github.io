@@ -24,8 +24,8 @@
     "description": "Link text for Linux distribution packages on the download page"
   },
   "homepage.download.foot": {
-    "message": "All artifacts are available on the {release}. aMule is also available in the repositories of the {distros}, though the packages may be outdated.",
-    "description": "Text of the download page card about the release page and Linux distribution packages; {release} and {distros} are links"
+    "message": "All artifacts are available on the {release}. On Debian and Ubuntu, the {apt} has the latest release. aMule is also available in the repositories of the {distros}, though the packages may be outdated.",
+    "description": "Text of the download page card about the release page and Linux distribution packages; {release}, {apt} and {distros} are links"
   },
   "homepage.download.foot.link": {
     "message": "latest release page",
@@ -904,5 +904,17 @@
   "homepage.download.next.title": {
     "message": "Next steps",
     "description": "Heading of the box on the download page pointing to the installation and quick-start guides"
+  },
+  "homepage.download.linux.apt.label": {
+    "message": "APT repository",
+    "description": "Label for the official Linux APT repository on the download page"
+  },
+  "homepage.download.linux.apt.distros": {
+    "message": "Debian, Ubuntu",
+    "description": "Button text on the download page linking to the APT repository setup; Debian and Ubuntu are distribution names"
+  },
+  "homepage.download.apt.link": {
+    "message": "official APT repository",
+    "description": "Link text for the official APT repository on the download page"
   }
 }

@@ -137,7 +137,7 @@ The result is written to the daemon log (read it with `amulecmd -c "show log"`),
 On modern Linux distributions the init system is **systemd**, so that is the recommended way to run `amuled` unattended; Gentoo uses **OpenRC** instead.
 
 :::tip
-Many distributions package `amuled` with a ready-made service (for example Debian/Ubuntu's `amule-daemon` package). If you installed aMule through your package manager, use that service instead of writing your own.
+Many distributions package `amuled` with a ready-made service (for example Debian/Ubuntu's `amule-daemon` package). If you installed aMule through your package manager, use that service instead of writing your own. The `amule-daemon` package from the [aMule APT repository](../installation/index.md#apt-repository-debian-and-ubuntu) has none: use the systemd unit below.
 :::
 
 ### systemd (modern Linux)

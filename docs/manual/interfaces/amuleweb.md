@@ -258,7 +258,7 @@ update-rc.d amule defaults
 
 ### Ubuntu built-in
 
-Ubuntu ships `/etc/init.d/amule-daemon`. Configure the user by editing `/etc/default/amule-daemon` — `amuled` will then start automatically at boot as that user.
+Ubuntu ships `/etc/init.d/amule-daemon`. Configure the user by editing `/etc/default/amule-daemon` — `amuled` will then start automatically at boot as that user. Installing `amule-daemon` from the [aMule APT repository](../installation/index.md#apt-repository-debian-and-ubuntu) removes both files.
 
 ## PHP Scripting (Advanced)
 
