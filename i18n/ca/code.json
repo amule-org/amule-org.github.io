@@ -48,7 +48,7 @@
     "message": "distribucions principals de Linux"
   },
   "homepage.download.foot": {
-    "message": "Tots els artefactes estan disponibles a {release}. aMule també està disponible als dipòsits de {distros}, encara que els paquets poden estar obsolets."
+    "message": "Tots els artefactes estan disponibles a {release}. En Debian i Ubuntu, el {apt} té l'última versió. aMule també està disponible als dipòsits de {distros}, encara que els paquets poden estar obsolets."
   },
   "homepage.download.foot.link": {
     "message": "darrera pàgina de llançament"
@@ -682,5 +682,8 @@
   },
   "homepage.download.static.link": {
     "message": "binaris estàtics per a Linux"
+  },
+  "homepage.download.apt.link": {
+    "message": "repositori APT oficial"
   }
 }

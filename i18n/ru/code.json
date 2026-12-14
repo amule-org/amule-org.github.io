@@ -21,7 +21,7 @@
     "message": "осторожно"
   },
   "homepage.download.foot": {
-    "message": "Все артефакты доступны на {release}. aMule также доступен в репозиториях {distros}, хотя пакеты могут быть устаревшими."
+    "message": "Все артефакты доступны на {release}. В Debian и Ubuntu последний выпуск есть в {apt}. aMule также доступен в репозиториях {distros}, хотя пакеты могут быть устаревшими."
   },
   "homepage.download.docker": {
     "message": "Для серверов и NAS-устройств также доступен {repo}, поддерживаемый участником команды aMule — см. {guide}."
@@ -682,5 +682,8 @@
   },
   "homepage.download.static.link": {
     "message": "Статические сборки для Linux"
+  },
+  "homepage.download.apt.link": {
+    "message": "официальный репозиторий APT"
   }
 }
