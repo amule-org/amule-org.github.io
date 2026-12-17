@@ -63,7 +63,7 @@
     "message": "Changelog"
   },
   "homepage.download.foot": {
-    "message": "Tutti gli artefatti sono disponibili nella {release}. aMule è disponibile anche nei repository delle {distros}, anche se i pacchetti potrebbero essere obsoleti."
+    "message": "Tutti gli artefatti sono disponibili nella {release}. Su Debian e Ubuntu, il {apt} contiene l'ultima release. aMule è disponibile anche nei repository delle {distros}, anche se i pacchetti potrebbero essere obsoleti."
   },
   "homepage.download.foot.link": {
     "message": "pagina dell'ultima release"
@@ -682,5 +682,8 @@
   },
   "homepage.download.static.link": {
     "message": "binari statici per Linux"
+  },
+  "homepage.download.apt.link": {
+    "message": "repository APT ufficiale"
   }
 }

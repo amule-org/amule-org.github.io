@@ -21,7 +21,7 @@
     "message": "waarschuwing"
   },
   "homepage.download.foot": {
-    "message": "Alle artefacten zijn beschikbaar op de {release}. aMule is ook beschikbaar in de opslagruimten van de {distros}, alhoewel de pakketten verouderd kunnen zijn."
+    "message": "Alle artefacten zijn beschikbaar op de {release}. Op Debian en Ubuntu bevat de {apt} de laatste uitgave. aMule is ook beschikbaar in de opslagruimten van de {distros}, alhoewel de pakketten verouderd kunnen zijn."
   },
   "homepage.download.source.targz": {
     "message": ".tar.gz"
@@ -682,5 +682,8 @@
   },
   "theme.blog.post.paginator.navAriaLabel": {
     "message": "Blogpost paginanavigatie"
+  },
+  "homepage.download.apt.link": {
+    "message": "officiële APT-opslagruimte"
   }
 }
