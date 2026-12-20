@@ -166,7 +166,7 @@ A website language has two parts: its translation files under `i18n/<code>/`, ma
    },
    ```
 
-   The locale code is used in the URL (`/de/…`) and must match the folder name under `i18n/`. If Weblate's folder name is not a valid BCP 47 tag (e.g. `zh_Hans`), use a valid code as the locale and point it at the folder with `path` and `htmlLang`, e.g. `'zh-Hans': {label: '简体中文', path: 'zh_Hans', htmlLang: 'zh-Hans'}`.
+   The locale code is used in the URL (`/de/…`) and must match the folder name under `i18n/`. Every `Website:` component sets its language code style to "BCP style using hyphen as a separator", so Weblate writes `zh-Hant`, not `zh_Hant`, and the folder name is always a valid locale code. Leave that setting alone: a folder Docusaurus cannot parse as a locale needs `path` and `htmlLang` to work around the name.
 
    Do not add the locale to the `language` array of the `@easyops-cn/docusaurus-search-local` theme: the documentation is English-only, so the search index uses English in every locale.
 
