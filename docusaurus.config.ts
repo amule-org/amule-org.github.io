@@ -47,17 +47,20 @@ const config: Config = {
 
   i18n: {
     defaultLocale: 'en',
-    locales: ['en', 'ca', 'es', 'fr', 'it', 'lv', 'pt-BR', 'ru', 'tr'],
+    locales: ['en', 'ca', 'cs', 'es', 'fr', 'it', 'lv', 'nl', 'pt-BR', 'ru', 'tr', 'zh-Hant'],
     localeConfigs: {
       en: {label: 'English'},
       ca: {label: 'Català'},
+      cs: {label: 'Čeština'},
       es: {label: 'Español'},
       fr: {label: 'français'},
       it: {label: 'Italiano'},
       lv: {label: 'Latviešu'},
+      nl: {label: 'Nederlands'},
       'pt-BR': {label: 'Português (Brasil)'},
       ru: {label: 'Русский'},
       tr: {label: 'Türkçe'},
+      'zh-Hant': {label: '繁體中文'},
     },
   },
 
