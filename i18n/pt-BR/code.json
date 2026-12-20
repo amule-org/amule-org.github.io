@@ -12,7 +12,7 @@
     "message": "SourceForge"
   },
   "homepage.download.foot": {
-    "message": "Todos os artefatos estão disponíveis na {release}. O aMule também está disponível nos repositórios das {distros}, apesar dos pacotes poderem estar desatualizados."
+    "message": "Todos os artefatos estão disponíveis na {release}. No Debian e no Ubuntu, o {apt} tem a versão mais recente. O aMule também está disponível nos repositórios das {distros}, embora os pacotes possam estar desatualizados."
   },
   "homepage.download.previous.link": {
     "message": "SourceForge"
@@ -682,5 +682,8 @@
   },
   "homepage.download.static.link": {
     "message": "Executáveis estáticos do Linux"
+  },
+  "homepage.download.apt.link": {
+    "message": "repositório APT oficial"
   }
 }
