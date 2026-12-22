@@ -1,6 +1,6 @@
 {
   "homepage.download.foot": {
-    "message": "Všechny artefakty jsou k dispozici v rámci {release}. aMule je také k dispozici v repozitářích {distros}, ačkoli balíčky mohou být zastaralé."
+    "message": "Všechny artefakty jsou k dispozici v rámci {release}. Na Debianu a Ubuntu je poslední vydání v {apt}. aMule je také k dispozici v repozitářích {distros}, ačkoli balíčky mohou být zastaralé."
   },
   "homepage.download.arch.x64": {
     "message": "x64"
@@ -682,5 +682,8 @@
   },
   "homepage.showcase.remote.lead": {
     "message": "Spusťte aMule na serveru nebo NAS a spravujte jej ze stolního počítače, prohlížeče nebo telefonu."
+  },
+  "homepage.download.apt.link": {
+    "message": "oficiální repozitář APT"
   }
 }

@@ -6,12 +6,12 @@
     "message": "Izmaiņu žurnāla RSS"
   },
   "link.item.label.Releases": {
-    "message": "Izlaidumi"
+    "message": "Laidieni"
   },
   "link.item.label.Source code": {
     "message": "Pirmkods"
   },
   "copyright": {
-    "message": "aMule — brīva programmatūra, kas izlaista saskaņā ar GNU GPL v2 licenci. aMule izstrādātāji nekādā veidā nekontrolē to, kādu saturu citi dalībnieki pārsūta, izmantojot eD2k/Kad tīklu, un nevar tikt saukti pie atbildības par trešo pušu veiktiem nepersoniskiem autortiesību pārkāpumiem vai citām nelikumīgām darbībām. Kopīgojiet datnes atbildīgi."
+    "message": "aMule ir brīva programmatūra, kas tiek izplatīta saskaņā ar GNU GPL v2 licenci. aMule izstrādātāji nekontrolē, ko citi dalībnieki pārsūta eD2k/Kad tīklos, un nevar tikt saukti pie atbildības par trešo pušu nepersoniskiem autortiesību pārkāpumiem vai citām nelikumīgām darbībām. Koplietojiet atbildīgi."
   }
 }
