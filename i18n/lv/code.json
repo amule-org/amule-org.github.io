@@ -1,12 +1,12 @@
 {
   "homepage.banner.changelog": {
-    "message": "izmaiņas →"
+    "message": "izmaiņu žurnālu →"
   },
   "homepage.banner.download": {
-    "message": "lejupielādēt"
+    "message": "lejupielādējiet"
   },
   "homepage.banner.text": {
-    "message": "Ir pieejama aMule {version} — variet {download} un skatīt veiktās {changelog} tagad"
+    "message": "Iznākusi aMule {version} — {download} vai izlasiet {changelog}"
   },
   "theme.navbar.mobileVersionsDropdown.label": {
     "message": "Versijas"
@@ -78,7 +78,7 @@
     "message": "Valodas"
   },
   "homepage.download.previous.title": {
-    "message": "Iepriekšējie izlaidumi"
+    "message": "Iepriekšējie laidieni"
   },
   "homepage.download.source.os": {
     "message": "Pirmkods"
@@ -93,13 +93,13 @@
     "message": "aMule logotips"
   },
   "theme.colorToggle.ariaLabel.mode.dark": {
-    "message": "tumšais motīvs"
+    "message": "tumšais režīms"
   },
   "theme.colorToggle.ariaLabel.mode.light": {
-    "message": "gaišais motīvs"
+    "message": "gaišais režīms"
   },
   "theme.colorToggle.ariaLabel.mode.system": {
-    "message": "sistēmas motīvs"
+    "message": "sistēmas režīms"
   },
   "theme.docs.versionBadge.label": {
     "message": "Versija: {versionLabel}"
@@ -108,10 +108,10 @@
     "message": "jaunākā versija"
   },
   "theme.lastUpdated.lastUpdatedAtBy": {
-    "message": "Atjaunināja{byUser}{atDate}"
+    "message": "Pēdējoreiz atjaunināts:{atDate}{byUser}"
   },
   "theme.lastUpdated.byUser": {
-    "message": " {user}"
+    "message": " ({user})"
   },
   "theme.lastUpdated.atDate": {
     "message": " {date}"
@@ -129,34 +129,34 @@
     "message": "Pārlūkot visu dokumentāciju →"
   },
   "homepage.features.languages.desc": {
-    "message": "Visa aMule saskarne tulkota 37 valodās. Lejupielādē un kopīgo datnes savā dzimtajā valodā — lietotāja saskarne automātiski pielāgojas Tavai sistēmas valodai."
+    "message": "Visa aMule saskarne ir tulkota 37 valodās. Lejupielādējiet un koplietojiet datnes savā dzimtajā valodā — saskarne automātiski pielāgojas jūsu lokālei."
   },
   "homepage.tagline": {
-    "message": "eD2k/Kad klients, kas saderīgs ar eMule un pieejams jebkurai operētājsistēmai"
+    "message": "Ar eMule saderīgs eD2k/Kad klients visām platformām"
   },
   "homepage.whatisamule.p1": {
-    "message": "aMule — brīvs, GPL licencēts vienādranga (P2P) datņu apmaiņas klients {ed2k} un {kad} tīkliem. Tas saderīgs ar eMule un darbojas vietēji Windows, macOS un Linux operētājsistēmās bez papildprogrammatūras — emulatora, virtualizācijas utt. Tas pats stāvoklis diskā, tas pats protokols un viena izpilddatne katrai nozīmīgai darbvirsmas operētājsistēmai."
+    "message": "aMule ir brīvs, ar GPL licencēts vienādranga datņu koplietošanas klients {ed2k} un {kad} tīkliem. Tas ir saderīgs ar eMule un darbojas kā vietēja lietotne sistēmās Windows, macOS un Linux. Tas pats stāvoklis diskā, tas pats protokols, viena izpildāmā datne katrai galvenajai darbvirsmas platformai."
   },
   "theme.docs.DocCard.categoryDescription.plurals": {
-    "message": "1 vienums|{count} vienumi(-s)"
+    "message": "{count} vienumu|{count} vienums|{count} vienumi"
   },
   "homepage.download.previous.body": {
-    "message": "Iepriekšējo izlaidumu versiju arhīvs pieejams {github} un {sourceforge}."
+    "message": "Iepriekšējie laidieni ir arhivēti vietnēs {github} un {sourceforge}."
   },
   "homepage.download.compile.link": {
     "message": "Kompilēšanas rokasgrāmatā"
   },
   "homepage.features.categories.desc": {
-    "message": "Iespēja organizēt lejupielādes pa kategorijām pēc paša atlasītām saglabāšanas mapēm un prioritātēm. Automātiski uztur kārtību tavā bibliotēkā, piemērojot konkrētus noteikumus katrai kategorijai."
+    "message": "Kārtojiet lejupielādes kategorijās ar savām saglabāšanas mapēm un prioritātēm. Lietojiet katrai kategorijai savas kārtulas, lai bibliotēkā automātiski valdītu kārtība."
   },
   "homepage.download.compile": {
     "message": "{link} ir norādījumi par to, kā izveidot aMule no pirmkoda."
   },
   "homepage.features.categories.title": {
-    "message": "Lejupielādes pa kategorijām"
+    "message": "Lejupielāžu kategorijas"
   },
   "homepage.download.source.platform": {
-    "message": "Tiem, kas grib kompilēt paši"
+    "message": "Kompilējiet paši"
   },
   "homepage.download.windows.portable.label": {
     "message": "Pārnēsājamā versija (.zip)"
@@ -165,7 +165,7 @@
     "message": "Uzstādīšanas rokasgrāmata"
   },
   "theme.SearchPage.existingResultsTitle": {
-    "message": "Meklēšanas rezultāti \"{query}\" vaicājumam"
+    "message": "Meklēšanas rezultāti vaicājumam „{query}”"
   },
   "homepage.download.docker": {
     "message": "Serveriem un NAS ierīcēm ir pieejams arī {repo}, ko uztur viens no aMule komandas biedriem — skatiet {guide}."
@@ -174,13 +174,13 @@
     "message": "uzstādīšanas rokasgrāmatas Docker sadaļu"
   },
   "homepage.download.docker.repo.link": {
-    "message": "neoficiālais Docker attēls"
+    "message": "neoficiāls Docker tēls"
   },
   "homepage.features.proxy.desc": {
-    "message": "Maršrutē savienojumus caur SOCKS4, SOCKS5 vai HTTP starpniekserveriem, lai nodrošinātu konfidencialitāti vai apietu tīkla ierobežojumus."
+    "message": "Novirziet savienojumus caur SOCKS4, SOCKS5 vai HTTP starpniekserveriem, lai aizsargātu privātumu vai apietu tīkla ierobežojumus."
   },
   "homepage.download.pageDescription": {
-    "message": "Lejupielādēt aMule Windows, macOS vai Linux operētājsistēmai vai tā pirmkodu."
+    "message": "Lejupielādējiet aMule operētājsistēmai Windows, macOS vai Linux vai kompilējiet to no pirmkoda."
   },
   "homepage.download.linux.os": {
     "message": "Linux"
@@ -192,13 +192,13 @@
     "message": "macOS 11.0+ · Apple Silicon · Intel"
   },
   "homepage.features.emuleCompatible.desc": {
-    "message": "Pilnībā saderīgs ar eMule un visiem pārējiem *Mule klientiem. Kopīgo datnes ar tiem pašiem avotiem - dalībniekiem, no kuriem tos lejupielādēji, pieslēdzies tiem pašiem serveriem un atveri tās pašas standarta ed2k:// saites."
+    "message": "Pilnībā saderīgs ar eMule un visiem *Mule klientiem protokola līmenī. Koplietojiet datnes ar tiem pašiem avotiem, pieslēdzieties tiem pašiem serveriem un atveriet standarta ed2k:// saites."
   },
   "homepage.download.foot": {
-    "message": "Visi gatavie izstrādājumi ir pieejami {release}. Tāpat aMule ir pieejama arī {distros} krātuvēs, kaut gan šīs programmatūras pakotnes var būt novecojušas."
+    "message": "Visas laidiena datnes ir pieejamas {release}. Debian un Ubuntu sistēmām jaunāko laidienu piedāvā {apt}. aMule ir pieejama arī {distros} repozitorijos, taču pakotnes var būt novecojušas."
   },
   "homepage.download.foot.link": {
-    "message": "jaunākās versijas izlaiduma lapā"
+    "message": "jaunākā laidiena lapā"
   },
   "homepage.download.version.date": {
     "message": "Publicēts {date}"
@@ -207,46 +207,46 @@
     "message": "nozīmīgāko Linux distribūciju"
   },
   "homepage.download.install.link": {
-    "message": "Ātrā uzsākšanas rokasgrāmata"
+    "message": "Ātrās sākšanas rokasgrāmata"
   },
   "homepage.download.install": {
-    "message": "{install} aptver visas operētājsistēmu saimes, un {quickstart} tevi viegli un raiti aiz rociņas izvedīs cauri visam uzstādīšanas un iestatīšanas murgam un parādīs, kā lejupielādēt jūsu pašu pirmo datni."
+    "message": "{install} aptver visas platformas, un {quickstart} soli pa solim palīdzēs ar iestatīšanu un pirmo lejupielādi."
   },
   "homepage.features.daemon.desc": {
-    "message": "Darbiniet aMule kā vieglu fona procesu (amuled) bez grafiskās saskarnes serveros, tīkla krātuves (NAS) ierīcēs vai virtuālos privātos serveros (VPS) — monitors nav nepieciešams."
+    "message": "Darbiniet aMule kā vieglu procesu bez grafiskās saskarnes (amuled) serveros, NAS ierīcēs vai VPS — displejs nav vajadzīgs."
   },
   "theme.docs.versions.unmaintainedVersionLabel": {
     "message": "Šī ir {siteTitle} {versionLabel} dokumentācija, kas vairs netiek aktīvi uzturēta."
   },
   "homepage.features.openSource.desc": {
-    "message": "GPL-2.0 licenzēta bez izsekošanas, reklāmām un piesaistes konkrētam izstrādātājam. Jūsu dati pieder jums — pārbaudiet pirmkodu un sniedziet savu artavu tā attīstībā."
+    "message": "Licencēta ar GPL-2.0, bez telemetrijas, reklāmām un piesaistes ražotājam. Jūsu dati pieder jums — pārbaudiet pirmkodu un piedalieties tā izstrādē."
   },
   "homepage.features.openSource.title": {
     "message": "Brīva un atvērta pirmkoda programmatūra"
   },
   "homepage.features.daemon.title": {
-    "message": "aMule fona programma"
+    "message": "aMule dēmons"
   },
   "homepage.hero.cta.quickstart": {
-    "message": "Ātrā uzsākšana"
+    "message": "Ātrā sākšana"
   },
   "theme.IconExternalLink.ariaLabel": {
     "message": "(atveras jaunā cilnē)"
   },
   "homepage.features.preview.title": {
-    "message": "Priekšskatīt pirms pilnīgas lejupielādes"
+    "message": "Priekšskatīšana pirms pabeigšanas"
   },
   "homepage.features.preview.desc": {
-    "message": "Variet paskatīt video vai paklausīt audio datni negaidot tā pilnīgu lejupielādēti. Saderīgs ar MPlayer, VLC un citiem multimediju atskaņotājiem."
+    "message": "Atskaņojiet video un audio datnes, pirms lejupielāde ir pabeigta. Saderīgs ar MPlayer, VLC un citiem multivides atskaņotājiem."
   },
   "homepage.features.search.title": {
-    "message": "Jaudīgs meklētājs"
+    "message": "Jaudīga meklēšana"
   },
   "homepage.features.search.desc": {
-    "message": "Iespēja meklēt eD2k serveros (vietējos un globālajos) un Kademlia mezglos. Kā arī atlasīt pēc tipa, izmēra un pieejamības. Atbalsta Būla operācijas (UN - AND, VAI - OR, NE - NOT)."
+    "message": "Meklējiet eD2k serveros (lokālajos un globālajos) un Kademlia mezglos. Filtrējiet pēc tipa, izmēra un pieejamības. Tiek atbalstīti Būla operatori (AND, OR, NOT)."
   },
   "homepage.hero.screenshot.alt": {
-    "message": "aMule lejupielādes cilne"
+    "message": "aMule lejupielāžu cilne"
   },
   "theme.AnnouncementBar.closeButtonAriaLabel": {
     "message": "Aizvērt"
@@ -255,13 +255,13 @@
     "message": "Uz jaunāku emuārrakstu"
   },
   "theme.blog.tagTitle": {
-    "message": "{nPosts} ar \"{tagName}\" birku"
+    "message": "{nPosts} ar birku „{tagName}”"
   },
   "theme.CodeBlock.copyButtonAriaLabel": {
     "message": "Kopēt kodu starpliktuvē"
   },
   "theme.docs.breadcrumbs.navAriaLabel": {
-    "message": "Ceļa pavediena (pēdu raksta) josla"
+    "message": "Navigācijas ceļš"
   },
   "homepage.download.linux.platform": {
     "message": "glibc ≥ 2.35 · x64 · ARM64"
@@ -282,7 +282,7 @@
     "message": "Šis autors vēl nav publicējis nevienu emuārrakstu."
   },
   "theme.blog.post.plurals": {
-    "message": "Nevienu emuārrakstu|{count} emuārraksts|{count} emuārraksti"
+    "message": "{count} emuārrakstu|{count} emuārraksts|{count} emuārraksti"
   },
   "theme.admonition.note": {
     "message": "piezīme"
@@ -291,31 +291,31 @@
     "message": "Emuārrakstu lapu navigācija"
   },
   "homepage.description": {
-    "message": "aMule — brīvs, visām operētājsistēmām paredzēts un ar eMule saderīgs eD2k/Kad klients Windows, macOS un Linux vidēm."
+    "message": "aMule ir brīvs, ar eMule saderīgs eD2k/Kad klients visām platformām — Windows, macOS un Linux."
   },
   "theme.blog.archive.description": {
-    "message": "Emuāra arhīvs"
+    "message": "Arhīvs"
   },
   "theme.docs.tagDocListPageTitle": {
-    "message": "{nDocsTagged} ar \"{tagName}\""
+    "message": "{nDocsTagged} ar birku „{tagName}”"
   },
   "theme.admonition.tip": {
     "message": "padoms"
   },
   "theme.blog.archive.title": {
-    "message": "Emuāra arhīvs"
+    "message": "Arhīvs"
   },
   "homepage.download.linux.appimage.label": {
     "message": "AppImage"
   },
   "homepage.download.linux.flatpak.label": {
-    "message": "Flatpak pakotne"
+    "message": "Flatpak"
   },
   "theme.blog.authorsList.viewAll": {
     "message": "Skatīt visus autorus"
   },
   "theme.SearchPage.documentsFound.plurals": {
-    "message": "Atrasts {count} dokuments|Atrasti {count} dokumenti"
+    "message": "Atrasts {count} dokumentu|Atrasts {count} dokuments|Atrasti {count} dokumenti"
   },
   "theme.blog.post.paginator.olderPost": {
     "message": "Uz vecāku emuārrakstu"
@@ -330,22 +330,22 @@
     "message": "informācija"
   },
   "theme.SearchBar.noResultsText": {
-    "message": "Neatradu neko"
+    "message": "Nav rezultātu"
   },
   "theme.common.editThisPage": {
     "message": "Rediģēt šo lapu"
   },
   "homepage.features.messaging.desc": {
-    "message": "Iespēja apmainīties ar ziņojumiem tieši ar citiem aMule dalībniekiem un uzturēt draugu sarakstu, lai saglabātu saikni ar saviem iecienītākajiem un regulārajiem kopīgošanas dalībniekiem."
+    "message": "Sūtiet ziņojumus tieši citiem aMule lietotājiem un uzturiet draugu sarakstu, lai paliktu saziņā ar saviem pastāvīgajiem koplietošanas partneriem."
   },
   "homepage.features.networks.desc": {
-    "message": "Variet vienlaikus pieslēgties gan tradicionālajam eD2k serveru tīklam, gan decentralizētajam Kademlia DHT tīklam, maksimāli palielinot savu sasniedzamību un datņu pieejamību."
+    "message": "Pieslēdzieties vienlaikus gan tradicionālajam eD2k serveru tīklam, gan bezservera Kademlia DHT tīklam, lai maksimāli palielinātu sasniedzamību un datņu pieejamību."
   },
   "homepage.features.bandwidthControl.title": {
-    "message": "Datu pārraides caurlaides kontrole"
+    "message": "Joslas platuma kontrole"
   },
   "homepage.features.ipFiltering.desc": {
-    "message": "Bloķē nevēlamās IP adreses, izmantojot standarta IP adrešu filtru sarakstus. Neļauj agresīviem, ļaunprātīgiem vai spiegu dalībniekiem pieslēgties jūsu klientam."
+    "message": "Bloķējiet nevēlamas IP adreses, izmantojot standarta IP filtru sarakstus. Neļaujiet agresīviem, ļaunprātīgiem vai spiegojošiem dalībniekiem pieslēgties jūsu klientam."
   },
   "theme.contentVisibility.unlistedBanner.message": {
     "message": "Šī lapa nav publiski pieejama. Meklētājprogrammas to neindeksēs, un piekļuve tai ir tikai lietotājiem, kam ir tiešā lapas saite."
@@ -354,7 +354,7 @@
     "message": "Ziņojumapmaiņa un draugi"
   },
   "homepage.features.compressedTransfers.desc": {
-    "message": "Datņu dati un serveru sakari tiek saspiesti ar zlib saspiešanas algoritmu, samazinot datu pārraides apjoma patēriņu saspiežamām datnēm un tekošo eD2k serveru slodzi.\n\nDatņu dārgumi un serveru čuksti zlib tērpā top saspiesti, lai ceļš tiem vieglāks un eD2k kalni no smaguma brīvi austu jaunam rītam. - Rainis.\n\nKad datnes un serveru sarunas sastop zlib burvību, to nastas izbālē; tie traucas viegli kā vējš, un eD2k sirdis vairs nepagurst zem smagā svara. - Aspazija."
+    "message": "Datņu dati un saziņa ar serveriem tiek saspiesti ar zlib, samazinot joslas platuma patēriņu saspiežamām datnēm un eD2k serveru slodzi."
   },
   "homepage.features.compressedTransfers.title": {
     "message": "Saspiesti pārsūtījumi"
@@ -363,43 +363,43 @@
     "message": "uzmanību"
   },
   "homepage.features.creditSystem.title": {
-    "message": "Atlīdzības uzskaites sistēma"
+    "message": "Kredītu sistēma"
   },
   "theme.TOCCollapsible.toggleButtonLabel": {
     "message": "Lapas saturs"
   },
   "homepage.features.nativePackages.title": {
-    "message": "Programmatūras pakotnes"
+    "message": "Pakotnes katrai platformai"
   },
   "theme.BackToTopButton.buttonAriaLabel": {
     "message": "Atgriezties lapas augšgalā"
   },
   "theme.SearchPage.noResultsText": {
-    "message": "Neatradu nevienu dokumentu"
+    "message": "Neviens dokuments netika atrasts"
   },
   "theme.NotFound.p2": {
-    "message": "Lūdzu, informējiet pirmavota tīmekļa vietnes uzturētāju, ka viņu norādītā saite uz konkrēto URL adresi vairs nav derīga."
+    "message": "Lūdzu, sazinieties ar tās vietnes īpašnieku, kuras saite jūs atveda uz sākotnējo URL, un paziņojiet, ka saite ir bojāta."
   },
   "homepage.features.folderRescan.desc": {
-    "message": "aMule uzrauga jūsu kopīgotās un ienākošās mapes un automātiski atlasa jaunas, izmainītas vai dzēstas datnes — nav nepieciešama pašrocīga mapju pārlāde, kad jūsu bibliotēkas saturs mainās."
+    "message": "aMule uzrauga jūsu koplietotās un ienākošo datņu mapes un automātiski pamana jaunas, mainītas vai noņemtas datnes — kad bibliotēka mainās, nekas nav jāpārlādē manuāli."
   },
   "homepage.features.creditSystem.desc": {
-    "message": "Iebūvētā kredītu un punktu sistēma atlīdzina dalībniekus, kuri aktīvi augšupielādē datus. Jo vairāk jūs kopīgojiet, jo augstāks ir jūsu vērtējums, kas nodrošina ātrāku lejupielādi."
+    "message": "Iebūvētā kredītu un vērtējuma sistēma atalgo lietotājus, kas aktīvi augšupielādē. Jo vairāk koplietojat, jo augstāks jūsu vērtējums — un ātrākas lejupielādes."
   },
   "theme.admonition.danger": {
     "message": "bīstami"
   },
   "theme.NotFound.p1": {
-    "message": "Mēs nevarējām atrast konkrēto lapu."
+    "message": "Neizdevās atrast to, ko meklējāt."
   },
   "homepage.features.nativePackages.desc": {
-    "message": "Uzstādīšanas programma un pārnēsājama .zip versija sistēmai Windows, Universal2 .dmg sistēmai macOS, AppImage un Flatpak sistēmai Linux, gan x64, gan ARM64 arhitektūrai — kā arī pilnībā statiskas binārās datnes bez grafiskās saskarnes Linux serveriem."
+    "message": "Uzstādīšanas programma un pārnēsājams .zip operētājsistēmai Windows, Universal2 .dmg operētājsistēmai macOS, AppImage un Flatpak operētājsistēmai Linux gan x64, gan ARM64 arhitektūrai — kā arī pilnībā statiskas izpilddatnes bez grafiskās saskarnes Linux serveriem."
   },
   "theme.NotFound.title": {
-    "message": "Konkrētā lapa neeksistē"
+    "message": "Lapa nav atrasta"
   },
   "homepage.features.folderRescan.title": {
-    "message": "Automātiska mapes atsvaidzināšana"
+    "message": "Automātiska mapju pārskenēšana"
   },
   "theme.blog.paginator.newerEntries": {
     "message": "Uz jaunākiem emuārrakstiem"
@@ -414,22 +414,22 @@
     "message": "Uz vecākiem emuārrakstiem"
   },
   "theme.blog.post.readingTime.plurals": {
-    "message": "Izlasāms {readingTime} minūtē|Izlasāms {readingTime} minūtēs"
+    "message": "Lasīšanas laiks: {readingTime} min|Lasīšanas laiks: {readingTime} min|Lasīšanas laiks: {readingTime} min"
   },
   "homepage.features.slotAllocation.title": {
-    "message": "Katram klientam izdalīts augšupielādes ātrums"
+    "message": "Augšupielādes slotu sadale"
   },
   "homepage.features.slotAllocation.desc": {
-    "message": "Ļauj precīzi kontrolēt, cik klientiem vienlaikus augšupielādēt datus, iestatot identisku katram klientam (vienam savienojumam) izdalītās spraugas augšupielādes ātruma ierobežojumu, tā iegūstot detalizētu kontroli pār savu kopējo augšupielādes caurlaidspēju."
+    "message": "Precīzi nosakiet, cik klientiem vienlaikus augšupielādēt, un iestatiet katram slotam vēlamo joslas platumu, tā smalki pārvaldot savu augšupielādes jaudu."
   },
   "homepage.features.sourceExchange.title": {
-    "message": "Avotu informācijas apmaiņa"
+    "message": "Avotu apmaiņa"
   },
   "homepage.features.systemTray.desc": {
-    "message": "Iespēja slēpt aMule sistēmas joslā un ļaut tai klusi darboties fonā. Darbojas Windows, macOS un visās galvenajās Linux darbavirsmu operētājsistēmās."
+    "message": "Minimizējiet aMule sistēmas ikonu joslā un ļaujiet tai klusi darboties fonā. Darbojas sistēmās Windows, macOS un visās galvenajās Linux darbvirsmās."
   },
   "theme.DocSidebarItem.expandCategoryAriaLabel": {
-    "message": "Izvērst sānjoslas '{label}' kategoriju"
+    "message": "Izvērst sānjoslas kategoriju „{label}”"
   },
   "theme.contentVisibility.draftBanner.title": {
     "message": "Lapas melnraksts"
@@ -450,37 +450,37 @@
     "message": "Aizvērt navigācijas joslu"
   },
   "theme.ErrorPageContent.title": {
-    "message": "Šī lapa nobruka."
+    "message": "Šī lapa avarēja."
   },
   "theme.SearchPage.emptyResultsTitle": {
     "message": "Meklēt dokumentācijā"
   },
   "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
-    "message": "Parādīt navigācijas joslu"
+    "message": "Pārslēgt navigācijas joslu"
   },
   "theme.docs.sidebar.expandButtonTitle": {
     "message": "Izvērst sānjoslu"
   },
   "homepage.features.systemTray.title": {
-    "message": "Ir sistēmas josla"
+    "message": "Sistēmas ikonu josla"
   },
   "homepage.features.secureIdentification.title": {
-    "message": "Droša atpazīšanas aizsardzība"
+    "message": "Droša identifikācija"
   },
   "theme.NavBar.navAriaLabel": {
-    "message": "Vietnes galvenā navigācijas/izvēlnes josla"
+    "message": "Galvenā navigācija"
   },
   "theme.blog.post.readMoreLabel": {
-    "message": "Lasīt visu {title} emuārrakstu"
+    "message": "Lasīt vairāk par „{title}”"
   },
   "homepage.features.remoteInterfaces.title": {
-    "message": "Attālās vadības saskarnes"
+    "message": "Attālinātās vadības saskarnes"
   },
   "theme.colorToggle.ariaLabel": {
-    "message": "Pārslēgties starp tumšo un gaišo motīvu (tiek izmantos {mode})"
+    "message": "Pārslēgt tumšo un gaišo režīmu (pašlaik: {mode})"
   },
   "homepage.features.ed2kLinks.desc": {
-    "message": "Noklikšķini uz ed2k:// un magnet: saitēm pārlūkā vai atver .emulecollection datnes, lai uzreiz sāktu lejupielādes. aMule reģistrē sevi kā to apstrādātāju sistēmās Windows, macOS, Linux un BSD."
+    "message": "Noklikšķiniet uz ed2k:// un magnet: saitēm pārlūkā vai atveriet .emulecollection datnes, lai uzreiz sāktu lejupielādi. aMule reģistrē sevi kā to apstrādātāju sistēmās Windows, macOS, Linux un BSD."
   },
   "theme.docs.paginator.navAriaLabel": {
     "message": "Dokumentu lapas"
@@ -492,19 +492,19 @@
     "message": "Dokumentu sānjosla"
   },
   "homepage.features.sourceExchange.desc": {
-    "message": "Automatiski apmainās ar avotu - dalībnieku, informāciju starp tīkla dalībniekiem, kas ļauj atklāt jaunus dalībniekus, no kuriem iespējams lejupielādēt konkrētās datnes, bez pastāvīgas vaicāšanas serverim."
+    "message": "aMule automātiski apmainās ar avotu sarakstiem ar pieslēgtajiem dalībniekiem, lai atrastu lejupielādēm vairāk avotu, atkārtoti nevaicājot serverim."
   },
   "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
-    "message": "Sakļaut atlases izvēlni"
+    "message": "Sakļaut nolaižamo izvēlni"
   },
   "theme.docs.tagDocListPageTitle.nDocsTagged": {
-    "message": "{count} dokuments atzīmēts ar birku|{count} dokumenti atzīmēti ar birku"
+    "message": "{count} dokumentu ar birku|{count} dokuments ar birku|{count} dokumenti ar birku"
   },
   "theme.docs.versions.unreleasedVersionLabel": {
     "message": "Šī ir nepublicēta {siteTitle} {versionLabel} versijas dokumentācija."
   },
   "theme.blog.post.readMore": {
-    "message": "Lasīt visu emuārrakstu"
+    "message": "Lasīt vairāk"
   },
   "homepage.features.ed2kLinks.title": {
     "message": "Saites ar vienu klikšķi"
@@ -513,13 +513,13 @@
     "message": "Ieslēgt/izslēgt rindu aplaušanu"
   },
   "theme.DocSidebarItem.collapseCategoryAriaLabel": {
-    "message": "Sakļaut sānjoslas '{label}' kategoriju"
+    "message": "Sakļaut sānjoslas kategoriju „{label}”"
   },
   "theme.docs.sidebar.collapseButtonTitle": {
     "message": "Sakļaut sānjoslu"
   },
   "homepage.features.secureIdentification.desc": {
-    "message": "Kriptogrāfiski drošā dalībnieka atpazīšana neļauj citiem tīkla dalībniekiem izlikties par jums, nozogot vai viltojot jūsu dalībnieka atpazīšanas kodu (jaucējvērtību). Tādējādi nosargājot jūsu kredītpunktus/reputāciju."
+    "message": "Kriptogrāfiski droša lietotāju identifikācija neļauj citiem tīkla dalībniekiem nozagt vai viltot jūsu klienta jaucējvērtību."
   },
   "theme.common.headingLinkTitle": {
     "message": "Tiešā saite uz {heading}"
@@ -528,73 +528,73 @@
     "message": "Aktuālo dokumentāciju skatiet {latestVersionLink} ({versionLabel})."
   },
   "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
-    "message": "Izvērst atlases izvēlni"
+    "message": "Izvērst nolaižamo izvēlni"
   },
   "homepage.download.linux.static.label": {
-    "message": "Statiski kompilētās izpilddatnes (.tar.gz)"
+    "message": "Statiskas izpilddatnes (.tar.gz)"
   },
   "homepage.hero.mobile.alt": {
     "message": "amuleapi tīmekļa saskarne viedtālrunī"
   },
   "homepage.cta.title": {
-    "message": "Gatavs sākt?"
+    "message": "Gatavi sākt?"
   },
   "homepage.cta.text": {
-    "message": "Lejupielādējiet savai operētājsistēmai atbilstošo aMule pakotni un sekojiet ātrās uzsākšanas rokasgrāmatas norādījumiem, lai lejupielādētu jūsu pirmo datni."
+    "message": "Lejupielādējiet aMule savai platformai un sekojiet ātrās sākšanas rokasgrāmatai, lai veiktu savu pirmo lejupielādi."
   },
   "homepage.showcase.networks.title": {
-    "message": "Divi tīkli — eD2k un Kademlia, viens klients"
+    "message": "Divi tīkli, viens klients"
   },
   "homepage.showcase.networks.lead": {
-    "message": "aMule atbalsta gan eD2k, gan Kademlia tīklus un ļauj vienlaikus lejupielādēt datnes no vienādranga dalībniekiem, kas atrasti gan ar serveru palīdzību, gan decentralizēti."
+    "message": "aMule vienlaikus izmanto eD2k un Kademlia, tāpēc katra lejupielāde izmanto gan serveru, gan bezservera tīkla dalībniekus."
   },
   "homepage.showcase.networks.alt": {
-    "message": "\"Tīkli\" cilne ar eD2k serveru sarakstu"
+    "message": "Cilne „Tīkli” ar eD2k serveru sarakstu"
   },
   "homepage.showcase.search.title": {
-    "message": "Atrodi to, ko meklē"
+    "message": "Atrodiet to, ko meklējat"
   },
   "homepage.showcase.search.lead": {
-    "message": "Meklē eD2k serveros un Kad tīklā vienlaikus, pēc tam nosūti rezultātus tieši uz savu lejupielāžu rindu."
+    "message": "Meklējiet eD2k serveros un Kad tīklā vienlaikus, pēc tam nosūtiet rezultātus tieši uz lejupielāžu rindu."
   },
   "homepage.showcase.search.alt": {
-    "message": "\"Meklēt / Meklējumi\" cilne ar meklēšanas vaicājumiem un to rezultātiem"
+    "message": "Cilne „Meklēšana” ar rezultātiem"
   },
   "homepage.showcase.integrity.title": {
     "message": "Lejupielādes, kurām var uzticēties"
   },
   "homepage.showcase.integrity.lead": {
-    "message": "Katra daļa tiek pārbaudīta pēc kontrolsummas, tāpēc bojāti dati tiek atklāti un automātiski lejupielādēti atkārtoti."
+    "message": "Katrai daļai tiek aprēķināta un pārbaudīta jaucējvērtība, tāpēc bojāti dati tiek atklāti un automātiski lejupielādēti vēlreiz."
   },
   "homepage.showcase.integrity.alt": {
-    "message": "\"Lejupielādes\" cilne, kurā redzama katras datnes lejupielādes gaita"
+    "message": "Cilne „Lejupielādes” ar katras datnes lejupielādes gaitu"
   },
   "homepage.showcase.remote.title": {
-    "message": "Pārvaldi no jebkuras vietas"
+    "message": "Vadiet no jebkuras vietas"
   },
   "homepage.showcase.remote.lead": {
-    "message": "Palaid aMule serverī vai NAS un pārvaldi to no sava datora, pārlūka vai tālruņa."
+    "message": "Palaidiet aMule serverī vai NAS un pārvaldiet to no sava datora, pārlūka vai tālruņa."
   },
   "homepage.showcase.remote.alt": {
     "message": "amuleapi tīmekļa saskarne ar datņu lejupielāžu sarakstu"
   },
   "homepage.showcase.bandwidth.title": {
-    "message": "Tavs joslas platums, tavi noteikumi"
+    "message": "Jūsu joslas platums, jūsu noteikumi"
   },
   "homepage.showcase.bandwidth.lead": {
-    "message": "Precīzi nosaki, cik lielu daļu no tava savienojuma izmanto aMule un kurš saņem tavu augšupielādi."
+    "message": "Precīzi nosakiet, cik lielu savienojuma daļu izmanto aMule un kas saņem jūsu augšupielādi."
   },
   "homepage.showcase.bandwidth.alt": {
-    "message": "\"Statistika\" cilne ar lejupielādes ātruma grafiku"
+    "message": "Cilne „Statistika” ar lejupielādes ātruma grafiku"
   },
   "homepage.showcase.security.title": {
     "message": "Iebūvēta drošība un privātums"
   },
   "homepage.showcase.security.lead": {
-    "message": "Neļauj nevēlamiem dalībniekiem piekļūt un sargā savu identitāti ar IP filtriem, kriptogrāfisku identifikāciju un starpniekservera atbalstu."
+    "message": "Neielaidiet nevēlamus dalībniekus un sargājiet savu identitāti ar IP filtriem, kriptogrāfisku identifikāciju un starpniekserveru atbalstu."
   },
   "homepage.showcase.security.alt": {
-    "message": "Drošības iestatījumi, tostarp IP adrešu filtrēšanas iestatījumi"
+    "message": "Drošības iestatījumi ar IP filtrēšanas opcijām"
   },
   "homepage.more.title": {
     "message": "Un vēl daudz kas"
@@ -606,10 +606,10 @@
     "message": "Lejupielādes beigās ātrs avots pārņem blokus, kas piešķirti daudz lēnākam avotam, lai datnes neiestrēgtu pie 99% viena lēna dalībnieka dēļ."
   },
   "homepage.features.verifyLocalData.title": {
-    "message": "Pārbaudīt vietējos datus"
+    "message": "Pārbaudīt lokālos datus"
   },
   "homepage.features.verifyLocalData.desc": {
-    "message": "Pēc pieprasījuma atkārtoti aprēķini kopīgoto datņu kontrolsummas, lai pārbaudītu, vai dati diskā joprojām ir neskarti."
+    "message": "Pēc pieprasījuma atkārtoti aprēķiniet koplietoto datņu jaucējvērtības, lai pārbaudītu, vai dati diskā joprojām ir neskarti."
   },
   "homepage.features.encryptedRemote.title": {
     "message": "Šifrēta attālinātā vadība"
@@ -621,19 +621,19 @@
     "message": "Piesaiste tīkla saskarnei"
   },
   "homepage.features.interfaceBinding.desc": {
-    "message": "Piesaisti aMule trafiku vienai tīkla saskarnei, piemēram, VPN, lai tas neizplūstu caur noklusējuma maršrutu, kamēr šī saskarne pastāv (nav pieejams BSD)."
+    "message": "Piesaistiet aMule datplūsmu vienai tīkla saskarnei, piemēram, VPN, lai tā neizplūstu caur noklusējuma maršrutu, kamēr šī saskarne pastāv (nav pieejams BSD)."
   },
   "homepage.features.appearance.title": {
     "message": "Gaišais un tumšais izskats"
   },
   "homepage.features.appearance.desc": {
-    "message": "Saskarne seko sistēmas gaišajai vai tumšajai tēmai, ar asām ikonām augstas izšķirtspējas displejos."
+    "message": "Saskarne seko sistēmas gaišajam vai tumšajam motīvam, un augstas izšķirtspējas displejos ikonas ir asas."
   },
   "homepage.download.other.title": {
     "message": "Citi aMule iegūšanas veidi"
   },
   "homepage.download.other.packages.title": {
-    "message": "Izlaiduma lapa un distribūciju pakotnes"
+    "message": "Laidiena lapa un distribūciju pakotnes"
   },
   "homepage.download.other.docker.title": {
     "message": "Docker"
@@ -645,30 +645,45 @@
     "message": "{link} ir paredzētas darbam bez grafiskās saskarnes: tās ietver tikai {amuled}, {amuleapi} (REST API un tīmekļa saskarne) un {amulecmd} datnes, kas nav atkarīgas no koplietojamām bibliotēkām."
   },
   "homepage.download.static.link": {
-    "message": "Linux statiski kompilētās izpilddatnes"
+    "message": "Linux statiskās izpilddatnes"
   },
   "theme.blog.sidebar.navAriaLabel": {
     "message": "Nesen publicēto emuārrakstu navigācija"
   },
   "theme.contentVisibility.draftBanner.message": {
-    "message": "Šī lapa ir melnraksta uzmetums. Tā būs pieejama tikai izstrādes laikā un nebūs galīgā lapas versija."
+    "message": "Šī lapa ir melnraksts. Tā būs redzama tikai izstrādes vidē un netiks iekļauta produkcijas būvējumā."
   },
   "theme.common.skipToMainContent": {
     "message": "Pāriet uz galveno saturu"
   },
   "homepage.features.remoteInterfaces.desc": {
-    "message": "Pārvaldiet aMule attālināti no jebkuras vietas pasaulē, lai kur jūs atrastos: ar attālās vadības grafisko saskarni (amulegui), REST API un mūsdienīgo pārlūka tīmekļa saskarni (amuleapi), komandrindas rīku (amulecmd) vai novecojušo, iepriekšējo paaudžu tīmekļa saskarni (amuleweb)."
+    "message": "Vadiet aMule no jebkuras vietas: ar vietējo attālināto GUI (amulegui), REST API un mūsdienīgu tīmekļa saskarni pārlūkā (amuleapi), komandrindas rīku (amulecmd) vai veco tīmekļa saskarni (amuleweb)."
   },
   "homepage.features.corruptionHandling.desc": {
-    "message": "Inteliģentais bojājumu apstrādes mehānisms (ICH — Intelligent Corruption Handling) un tā uzlabotā versija (AICH — Advanced Intelligent Corruption Handling) automātiski atrod un labo bojātos lejupielādes blokus, nodrošinot pilnīgas un nebojātas datnes bez nepieciešamības sākt lejupielādi no jauna."
+    "message": "Inteliģentā bojājumu apstrāde (ICH) un AICH automātiski atklāj un salabo bojātas lejupielādes daļas, nodrošinot pilnīgas, neskartas datnes bez lejupielādes sākšanas no jauna."
   },
   "homepage.features.corruptionHandling.title": {
-    "message": "Lejupielādes bojājumu apstrāde"
+    "message": "Bojājumu apstrāde"
   },
   "homepage.features.powerShare.desc": {
-    "message": "Piešķiriet kopīgotām datnēm visaugstāko prioritāti augšupielādes rindā, lai tās pēc iespējas ātrāk izplatītos starp tīkla dalībniekiem — šī funkcija ir īpaši noderīga, kopīgojot jaunu, ekskluzīvu saturu. eMule šo funkciju sauc par PowerShare."
+    "message": "Piešķiriet savām publicētajām datnēm augstāko prioritāti augšupielādes rindā, lai tās tīklā izplatītos pēc iespējas ātrāk — ideāli jauna satura koplietošanai. eMule šī funkcija ir pazīstama kā PowerShare."
   },
   "homepage.features.powerShare.title": {
-    "message": "Kopīgoto datņu izplatīšanas prioritāte"
+    "message": "Publicēto datņu prioritāte"
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "Rādīt visus rezultātus sadaļā „{context}”"
+  },
+  "homepage.download.macos.dmg.arch": {
+    "message": "Universal2"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "Rādīt visus rezultātus ārpus sadaļas „{context}”"
+  },
+  "homepage.features.bandwidthControl.desc": {
+    "message": "Iestatiet stingrus augšupielādes un lejupielādes ātruma ierobežojumus, ko precīzi uztur marķieru spaiņa (token bucket) ierobežotāji. Ierobežojiet aMule, lai tā nekad nepārslogotu jūsu savienojumu, vai ļaujiet tai strādāt ar pilnu jaudu, kad esat prom."
+  },
+  "homepage.download.apt.link": {
+    "message": "oficiālais APT repozitorijs"
   }
 }
