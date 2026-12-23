@@ -615,7 +615,7 @@
     "message": "Šifrēta attālinātā vadība"
   },
   "homepage.features.encryptedRemote.desc": {
-    "message": "Attālinātās saskarnes šifrē savienojumu ar kodolu, pēc jaunas uzstādīšanas savienojumi tiek pieņemti tikai no vietējā datora, un neveiksmīgi pieteikšanās mēģinājumi tiek ierobežoti."
+    "message": "Attālinātās saskarnes šifrē savienojumu ar kodolu, pēc jaunas uzstādīšanas savienojumi tiek pieņemti tikai no vietējā datora, un neveiksmīgi pierakstīšanās mēģinājumi tiek ierobežoti."
   },
   "homepage.features.interfaceBinding.title": {
     "message": "Piesaiste tīkla saskarnei"
