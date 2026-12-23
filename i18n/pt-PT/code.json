@@ -1,1 +1,548 @@
-{}
+{
+  "homepage.features.sourceExchange.title": {
+    "message": "Troca de Fonte"
+  },
+  "homepage.download.previous.entry.sourceforge": {
+    "message": "SourceForge"
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "1 item|{count} itens"
+  },
+  "homepage.features.systemTray.desc": {
+    "message": "Minimize aMule para a bandeja do sistema e deixe-o em execução em segundo plano. Funciona com o Windows, macOS, e todos os ambientes principais de Linux."
+  },
+  "homepage.features.networks.title": {
+    "message": "eD2k + Kademlia"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "Etiquetas"
+  },
+  "theme.admonition.caution": {
+    "message": "cuidado"
+  },
+  "homepage.download.docker": {
+    "message": "Para os servidores e dispositivos NAS, um {repo}, mantido por um membro da 'Equipa' do aMule, também está disponível — consulte o {guide}."
+  },
+  "homepage.download.source.targz": {
+    "message": ".tar.gz"
+  },
+  "homepage.features.creditSystem.title": {
+    "message": "Sistema de Créditos"
+  },
+  "homepage.features.languages.desc": {
+    "message": "A interface completa do aMule é traduzida para 37 idiomas. Transfira e partilhe ficheiros no seu idioma nativo — a IU adapta-se automaticamente ao seu idioma."
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "Nesta página"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "Etiquetas:"
+  },
+  "homepage.features.nativePackages.title": {
+    "message": "Pacotes Nativos"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "modo do sistema"
+  },
+  "homepage.download.previous.link": {
+    "message": "SourceForge"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "modo claro"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "Expandir categoria da barra lateral '{label}'"
+  },
+  "homepage.features.languages.title": {
+    "message": "37 Idiomas da Interface"
+  },
+  "homepage.features.corruptionHandling.desc": {
+    "message": "O 'Gestor Inteligente de Corrupção' (ICH) e o AICH detetam e reparam automaticamente blocos de transferência corrompidos, garantindo ficheiros completos e intactos sem ser necessário recomeçar."
+  },
+  "homepage.download.title": {
+    "message": "Transferência"
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "Página esboço"
+  },
+  "homepage.download.previous.body": {
+    "message": "Os lançamentos anteriores estão arquivados no {github} e {sourceforge}."
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "Fechar"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "Deslize para o topo"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "Artigo mais recente"
+  },
+  "homepage.features.proxy.desc": {
+    "message": "Encaminhe as ligações através de proxies SOCKS4, SOCKS5, ou HTTP para maior privacidade ou para contornar restrições de rede."
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "Ocultar Barra Lateral"
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "Página não listada"
+  },
+  "homepage.features.ipFiltering.title": {
+    "message": "Filtragem de IP"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "Não foram encontrados documentos"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "Ver todos os resultados"
+  },
+  "homepage.download.arch.x64": {
+    "message": "x64"
+  },
+  "theme.blog.tagTitle": {
+    "message": "{nPosts} etiquetado com \"{tagName}\""
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "Copiar Código para Área de Transferência"
+  },
+  "theme.NotFound.p2": {
+    "message": "Por favor, contacte o proprietário do ''site'' que o associou ao URL original e informe-os sobre a hiperligação deles com problemas."
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "Fechar barra de navegação"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "Esta página crachou."
+  },
+  "homepage.download.macos.dmg.label": {
+    "message": "Imagem de disco (.dmg)"
+  },
+  "homepage.download.install.link": {
+    "message": "Guia de Início Rápido"
+  },
+  "homepage.download.linux.platform": {
+    "message": "glibc ≥ 2.35 · x64 · ARM64"
+  },
+  "homepage.download.pageDescription": {
+    "message": "Transfira aMule para o Windows, macOS, Linux ou crie a partir da fonte."
+  },
+  "homepage.features.preview.title": {
+    "message": "Pré-visualizar Antes de Terminar"
+  },
+  "theme.SearchBar.label": {
+    "message": "Procurar"
+  },
+  "homepage.features.folderRescan.desc": {
+    "message": "O aMule vigia as suas pastas partilhadas e de 'Entrada' e deteta automaticamente ficheiros novos, alterados ou removidos — sem necessidade de recarregar manualmente quando a sua biblioteca muda."
+  },
+  "homepage.download.compile.link": {
+    "message": "Guia de compilação"
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "Ver todos os resultados em \"{context}\""
+  },
+  "theme.admonition.warning": {
+    "message": "aviso"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "Navegação dos artigos mais recentes do blogue"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "Procurar na documentação"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "Última atualização {atDate}{byUser}"
+  },
+  "homepage.features.messaging.desc": {
+    "message": "Troque mensagens diretamente com os outros utilizadores do aMule e mantenha uma lista de amigos para ficar em contacto com os seus parceiros de partilha habituais."
+  },
+  "homepage.features.networks.desc": {
+    "message": "Ligue em simultâneo à rede tradicional de servidores eD2k e à DHT Kademlia sem servidores, maximizando o seu alcance e a disponibilidade dos ficheiros."
+  },
+  "homepage.features.categories.desc": {
+    "message": "Organize as transferências em categorias com caminhos de guardar personalizados e prioridades. Aplique as regras por categoria para manter a sua biblioteca organizada automaticamente."
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "Alternar Barra de Navegação"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "Autores"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "Entradas mais recentes"
+  },
+  "homepage.features.preview.desc": {
+    "message": "Reproduza vídeos e ficheiros de áudio antes da transferência terminar. Compatível com MPlayer, VLC, e outros reprodutores de multimédia."
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "Expandir a barra lateral"
+  },
+  "theme.docs.paginator.next": {
+    "message": "Seguinte"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}"
+  },
+  "homepage.features.docsLink": {
+    "message": "Explore a documentação completa →"
+  },
+  "homepage.features.bandwidthControl.title": {
+    "message": "Controlo da Largura de Banda"
+  },
+  "homepage.features.systemTray.title": {
+    "message": "Bandeja do Sistema"
+  },
+  "homepage.features.daemon.desc": {
+    "message": "Execute o aMule como um processo leve sem interface gráfica (amuled) nos servidores, dispositivos NAS, ou instâncias VPS — não é necessário qualquer ecrã gráfico."
+  },
+  "homepage.features.secureIdentification.title": {
+    "message": "Identificação Segura"
+  },
+  "homepage.download.foot.link": {
+    "message": "página de lançamentos mais recente"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "modo escuro"
+  },
+  "homepage.download.linux.os": {
+    "message": "Linux"
+  },
+  "homepage.hero.cta.download": {
+    "message": "Transferir"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "Esta página é um esboço. Esta só estará visível no desenvolvimento e é excluída da criação de produção."
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "Principal"
+  },
+  "homepage.features.folderRescan.title": {
+    "message": "Nova Pesquisa Automática de Pastas"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "Ler mais sobre {title}"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "Em qualquer lugar"
+  },
+  "homepage.features.proxy.title": {
+    "message": "Suporte para Proxy"
+  },
+  "homepage.features.remoteInterfaces.title": {
+    "message": "Interfaces Remotas"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "Mude entre o modo claro e escuro (atualmente {mode})"
+  },
+  "homepage.download.install": {
+    "message": "O {install} abrange todas as plataformas, e o {quickstart} orienta-o na configuração e na sua primeira transferência."
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "Tentar Novamente"
+  },
+  "homepage.features.emuleCompatible.title": {
+    "message": "Compatível com aMule"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "Versões"
+  },
+  "homepage.download.compile": {
+    "message": "A {link} tem instruções para a criação de aMule a partir da fonte."
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "Esta é a documentação do {siteTitle} {versionLabel}, que já não é mantida ativamente."
+  },
+  "homepage.features.remoteInterfaces.desc": {
+    "message": "Controle o aMule a partir de qualquer lugar: uma GUI remota nativa (amulegui), uma API REST e uma IU da Web moderna para o navegador (amuleapi), uma ferramenta de linha de comandos (amulecmd) ou a IU da Web antiga (amuleweb)."
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "Página principal"
+  },
+  "homepage.tagline": {
+    "message": "Cliente eD2k/Kad compatível com o aMule para todas as plataformas"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "Navegação da página da lista de blogues"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "Este autor ainda não publicou quaisquer artigos."
+  },
+  "homepage.features.corruptionHandling.title": {
+    "message": "Gestão de Corrupção"
+  },
+  "homepage.features.categories.title": {
+    "message": "Categorias de Transferência"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "Páginas da Documentação"
+  },
+  "theme.blog.post.plurals": {
+    "message": "Um artigo|{count} artigos"
+  },
+  "homepage.features.creditSystem.desc": {
+    "message": "Um sistema integrado de créditos e pontuação recompensa os utilizadores que enviam ativamente. Quanto mais partilhar, mais alta será a sua pontuação, o que resulta em transferências mais rápidas."
+  },
+  "homepage.hero.screenshot.alt": {
+    "message": "Separador de transferências de aMule"
+  },
+  "theme.admonition.note": {
+    "message": "nota"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "Navegação da página de artigos do blogue"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "Expandir Barra Lateral"
+  },
+  "homepage.features.powerShare.desc": {
+    "message": "Dê prioridade máxima aos seus ficheiros lançados na fila de envio, para que se propaguem pela rede o mais depressa possível — ideal para partilhar conteúdos novos. No eMule, esta funcionalidade é conhecida como PowerShare."
+  },
+  "homepage.features.openSource.desc": {
+    "message": "Licenciado sob a GPL-2.0, sem telemetria, sem publicidade, e sem dependência de um fornecedor. Os seus dados são seus — inspecione e contribua para o código-fonte."
+  },
+  "homepage.download.windows.os": {
+    "message": "Windows"
+  },
+  "homepage.description": {
+    "message": "aMule é um cliente eD2k/Kad gratuito, compatível com o eMule e disponível para todas as plataformas, Windows, macOS e Linux."
+  },
+  "homepage.download.previous.title": {
+    "message": "Lançamentos anteriores"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": " pelo {user}"
+  },
+  "homepage.features.ipFiltering.desc": {
+    "message": "Bloqueie endereços de IP indesejados utilizando as listas de filtros de IP padrão. Impeça que pares agressivos, maliciosos ou espiões se liguem ao seu cliente."
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "Esta página não está listada. Os motores de pesquisa não a irão indexar, e só os utilizadores que tenham uma hiperligação direta podem aceder-lhe."
+  },
+  "theme.blog.archive.description": {
+    "message": "Arquivo"
+  },
+  "homepage.download.macos.platform": {
+    "message": "macOS 11.0+ · Apple Silicon · Intel"
+  },
+  "homepage.features.slotAllocation.title": {
+    "message": "Alocação de Posição"
+  },
+  "homepage.features.bandwidthControl.desc": {
+    "message": "Defina os limites rígidos de velocidade de envio e de transferência, aplicados por limitadores precisos de \"token-bucket\". Limite o aMule para que nunca sature a sua ligação — ou deixe-o funcionar a toda a velocidade quando estiver ausente."
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "{nDocsTagged} com \"{tagName}\""
+  },
+  "homepage.features.compressedTransfers.desc": {
+    "message": "Os dados dos ficheiros e a comunicação com o servidor são comprimidos com zlib, o que reduz a utilização da largura de banda para ficheiros compressíveis e diminui a carga nos servidores eD2k."
+  },
+  "homepage.features.emuleCompatible.desc": {
+    "message": "Totalmente compatível ao nível do protocolo com o eMule e todos os clientes *Mule. Partilhe os ficheiros com as mesmas fontes, ligue aos mesmos servidores, e abra as hiperligações ed2k:// padrão."
+  },
+  "theme.admonition.tip": {
+    "message": "dica"
+  },
+  "theme.admonition.danger": {
+    "message": "perigo"
+  },
+  "homepage.download.windows.installer.label": {
+    "message": "Instalador (.exe)"
+  },
+  "homepage.features.openSource.title": {
+    "message": "Código Aberto e Gratuito"
+  },
+  "homepage.hero.logo.alt": {
+    "message": "Logótipo do aMule"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← Voltar para Menu Principal"
+  },
+  "homepage.download.source.platform": {
+    "message": "Crie-o você mesmo"
+  },
+  "homepage.download.windows.portable.label": {
+    "message": "Portátil (.zip)"
+  },
+  "homepage.features.powerShare.title": {
+    "message": "Prioridade de Lançamento"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "Entradas mais antigas"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "Barra lateral da Documentação"
+  },
+  "homepage.features.messaging.title": {
+    "message": "Mensagens e Amigos"
+  },
+  "theme.blog.archive.title": {
+    "message": "Arquivo"
+  },
+  "homepage.whatisamule.p1": {
+    "message": "aMule é um cliente de partilha de ficheiros ponto a ponto, gratuito e licenciado sob a GPL, para as redes {ed2k} e {kad}. É compatível com o eMule e funciona de forma nativa no Windows, no macOS e no Linux. O mesmo estado em disco, o mesmo protocolo, um único binário para cada ambiente de trabalho principal."
+  },
+  "homepage.download.macos.os": {
+    "message": "macOS"
+  },
+  "homepage.features.sourceExchange.desc": {
+    "message": "Troque automaticamente listas de fontes com os pares ligados para descobrir mais fontes para as suas transferências, sem consultar o servidor repetidamente."
+  },
+  "homepage.download.linux.appimage.label": {
+    "message": "Imagem da Aplicação"
+  },
+  "homepage.download.linux.flatpak.label": {
+    "message": "Flatpak"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "Ver todos os autores"
+  },
+  "homepage.features.slotAllocation.desc": {
+    "message": "Controle exatamente quantos clientes envia em simultâneo e defina os objetivos da largura de banda por posição, obtendo um controlo detalhado da sua capacidade de envio."
+  },
+  "homepage.download.macos.dmg.arch": {
+    "message": "Universal2"
+  },
+  "homepage.features.compressedTransfers.title": {
+    "message": "Transferências Comprimidas"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "Ocultar Menu Suspenso"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "Idiomas"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "Encontrado um documento|Encontrados {count} documentos"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "Copiar"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "Um documento etiquetado|{count} documentos etiquetados"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "Ver todos os resultados fora de \"{context}\""
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "Artigo mais antigo"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "Ver todas as etiquetas"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "Esta é a documentação não lançada da versão {versionLabel} do {siteTitle}."
+  },
+  "homepage.download.install.guide.link": {
+    "message": "Guia de Instalação"
+  },
+  "homepage.download.previous.entry.github": {
+    "message": "GitHub"
+  },
+  "theme.NotFound.p1": {
+    "message": "Nós não conseguimos encontrar o que procurava."
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "Resultados da procura para \"{query}\""
+  },
+  "theme.blog.post.readMore": {
+    "message": "Ler mais"
+  },
+  "homepage.features.search.title": {
+    "message": "Pesquisa Poderosa"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "Copiado"
+  },
+  "homepage.features.daemon.title": {
+    "message": "Daemon aMule"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "Alternar Quebra Automática de Linha"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "Ocultar categoria da barra lateral '{label}'"
+  },
+  "homepage.download.windows.platform": {
+    "message": "Windows 10/11 · x64 · ARM64"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "Ocultar a barra lateral"
+  },
+  "homepage.download.version.date": {
+    "message": "Lançado em {date}"
+  },
+  "homepage.download.distros.link": {
+    "message": "principais distribuições de Linux"
+  },
+  "theme.admonition.info": {
+    "message": "informação"
+  },
+  "homepage.download.source.os": {
+    "message": "Código-fonte"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "Ir para conteúdo principal"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "Sem resultados"
+  },
+  "homepage.features.secureIdentification.desc": {
+    "message": "A identificação segura e criptográfica de utilizadores impede que o 'hash' do seu cliente seja roubado ou falsificado por outros pares na rede."
+  },
+  "homepage.download.version.changelog": {
+    "message": "Registo de alterações"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "Hiperligação direta para {heading}"
+  },
+  "homepage.hero.cta.quickstart": {
+    "message": "Início Rápido"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "Para documentação atualizada, consulte {latestVersionLink} ({versionLabel})."
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "Versão: {versionLabel}"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "versão mais recente"
+  },
+  "theme.common.editThisPage": {
+    "message": "Editar esta página"
+  },
+  "homepage.download.arch.arm64": {
+    "message": "ARM64"
+  },
+  "homepage.features.search.desc": {
+    "message": "Procure nos servidores eD2k (locais e globais) e nos nós Kademlia. Filtre por tipo, tamanho, e disponibilidade. Os operadores boolianos (AND, OR, NOT) suportados."
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(abre num separador novo)"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "Expandir Menu Suspenso"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "Anterior"
+  },
+  "homepage.download.previous.github.link": {
+    "message": "GitHub"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "Leitura de 1 min.|Leitura de {readingTime} min."
+  },
+  "theme.NotFound.title": {
+    "message": "Página Não Encontrada"
+  },
+  "homepage.features.ed2kLinks.desc": {
+    "message": "Clique nas hiperligações ed2k:// e magnet: no seu navegador, ou abra ficheiros .emulecollection, para iniciar as transferências instantaneamente. O aMule regista-se como o programa responsável por as abrir no Windows, macOS, Linux e BSD."
+  },
+  "homepage.features.ed2kLinks.title": {
+    "message": "Hiperligações 1-Clique"
+  },
+  "homepage.features.nativePackages.desc": {
+    "message": "Instalador e ficheiro .zip portátil para o Windows, .dmg Universal2 para macOS, AppImage e Flatpak no Linux, para ambos x64 e ARM64 — além de binários sem interface gráfica totalmente estáticos para os servidores Linux."
+  },
+  "homepage.download.foot": {
+    "message": "Todos os artefactos estão disponíveis na {release}. No Debian e no Ubuntu, o {apt} tem a versão mais recente. O aMule também está disponível nos repositórios das {distros}, embora os pacotes possam estar desatualizados."
+  }
+}
