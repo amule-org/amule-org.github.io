@@ -544,5 +544,74 @@
   },
   "homepage.download.foot": {
     "message": "Todos os artefactos estão disponíveis na {release}. No Debian e no Ubuntu, o {apt} tem a versão mais recente. O aMule também está disponível nos repositórios das {distros}, embora os pacotes possam estar desatualizados."
+  },
+  "homepage.banner.download": {
+    "message": "transferir"
+  },
+  "homepage.download.linux.static.label": {
+    "message": "Binários estáticos (.tar.gz)"
+  },
+  "homepage.banner.changelog": {
+    "message": "registo de alterações →"
+  },
+  "homepage.banner.text": {
+    "message": "Foi lançada a versão {version} do aMule — {download} ou leia {changelog}"
+  },
+  "homepage.download.static": {
+    "message": "Os {link} não têm interface gráfica: eles contêm apenas {amuled}, {amuleapi} (API REST e IU da Web) e {amulecmd}, sem dependências de bibliotecas partilhadas."
+  },
+  "homepage.download.static.link": {
+    "message": "Binários estáticos do Linux"
+  },
+  "homepage.showcase.networks.title": {
+    "message": "Duas redes, um cliente"
+  },
+  "homepage.showcase.bandwidth.lead": {
+    "message": "Decida exatamente o quanto da sua ligação o aMule utiliza e quem recebe os seus envios."
+  },
+  "homepage.showcase.networks.lead": {
+    "message": "O aMule fala eD2k e Kademlia em simultâneo, por isso cada transferência recorre tanto a pares baseados em servidores como a pares sem servidor."
+  },
+  "homepage.showcase.remote.alt": {
+    "message": "IU da Web de amuleapi que mostra a lista de transferências"
+  },
+  "homepage.showcase.search.lead": {
+    "message": "Consulte os servidores eD2k e a rede Kad de uma só vez e envie depois os resultados diretamente para a sua fila de transferências."
+  },
+  "homepage.showcase.search.alt": {
+    "message": "Separador de procuras com resultados"
+  },
+  "homepage.showcase.integrity.title": {
+    "message": "Transferências em que pode confiar"
+  },
+  "homepage.showcase.search.title": {
+    "message": "Encontre o que está à procura"
+  },
+  "homepage.showcase.remote.title": {
+    "message": "Controle-o em qualquer lugar"
+  },
+  "homepage.cta.title": {
+    "message": "Pronto para começar?"
+  },
+  "homepage.cta.text": {
+    "message": "Transfira o aMule para a sua plataforma e siga o guia de 'Início Rápido' para efetuar a sua primeira transferência."
+  },
+  "homepage.showcase.integrity.alt": {
+    "message": "Separador de transferências com o progresso de cada ficheiro"
+  },
+  "homepage.hero.mobile.alt": {
+    "message": "IU da Web de amuleapi num telemóvel"
+  },
+  "homepage.showcase.networks.alt": {
+    "message": "Separador de redes com a lista de servidores eD2K"
+  },
+  "homepage.showcase.bandwidth.title": {
+    "message": "A sua largura de banda, as suas regras"
+  },
+  "homepage.showcase.integrity.lead": {
+    "message": "Cada fragmento é validado através de um 'hash' e verificado, pelo que os dados corrompidos são detetados e transferidos novamente de forma automática."
+  },
+  "homepage.showcase.remote.lead": {
+    "message": "Execute aMule num servitor ou NAS e controle-o no seu ambiente de trabalho, no seu navegador, ou no seu telemóvel."
   }
 }
