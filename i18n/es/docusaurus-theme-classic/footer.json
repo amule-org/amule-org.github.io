@@ -1,6 +1,6 @@
 {
   "copyright": {
-    "message": "aMule es software libre publicado bajo la GNU GPL v2. Los desarrolladores de aMule no tienen control sobre lo que otros peers transfieren a través de eD2k/Kad y no pueden considerarse responsables de infracciones de derechos de autor u otras actividades ilegales cometidas por terceros. Comparte de forma responsable."
+    "message": "aMule es software libre distribuido bajo la licencia GNU GPL v2. Los desarrolladores de aMule no tienen control sobre lo que otros pares transfieren a través de eD2k/Kad y no pueden considerarse responsables de infracciones de derechos de autor no personales ni de otras actividades ilegales cometidas por terceros. Comparte de forma responsable."
   },
   "link.item.label.Blog RSS": {
     "message": "Blog RSS"

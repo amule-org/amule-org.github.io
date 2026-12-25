@@ -27,7 +27,7 @@
     "message": "principales distribuciones de Linux"
   },
   "homepage.download.foot": {
-    "message": "Todos los artefactos están disponibles en la {release}. aMule también está disponible en los repositorios de las {distros}, aunque puede que los paquetes estén desactualizados."
+    "message": "Todos los artefactos están disponibles en la {release}. En Debian y Ubuntu, el {apt} dispone de la última versión. aMule también está disponible en los repositorios de las {distros}, aunque puede que los paquetes estén desactualizados."
   },
   "homepage.download.foot.link": {
     "message": "página de la release más reciente"
@@ -246,10 +246,10 @@
     "message": "Identificación segura"
   },
   "homepage.features.slotAllocation.desc": {
-    "message": "Controla exactamente a cuántos clientes subes de forma simultánea y fija objetivos de ancho de banda por slot para ajustar con precisión tu capacidad de subida."
+    "message": "Controla exactamente a cuántos clientes subes de forma simultánea y fija objetivos de ancho de banda por ranura para ajustar con precisión tu capacidad de subida."
   },
   "homepage.features.slotAllocation.title": {
-    "message": "Asignación de slots"
+    "message": "Asignación de ranuras"
   },
   "homepage.features.sourceExchange.desc": {
     "message": "Intercambia automáticamente listas de fuentes con pares conectados para descubrir más fuentes para tus descargas sin tener que consultar al servidor de forma repetida."
@@ -279,7 +279,7 @@
     "message": "Cliente eD2k/Kad multiplataforma compatible con eMule"
   },
   "homepage.whatisamule.p1": {
-    "message": "aMule es un cliente peer-to-peer (P2P) para compartir archivos, libre y con licencia GPL, para las redes {ed2k} y {kad}. Es compatible con eMule y se ejecuta de forma nativa en Windows, macOS y Linux. Mismo estado en disco, mismo protocolo y un binario nativo para cada plataforma de escritorio principal."
+    "message": "aMule es un cliente P2P para compartir archivos, libre y con licencia GPL, para las redes {ed2k} y {kad}. Es compatible con eMule y se ejecuta de forma nativa en Windows, macOS y Linux. Mismo estado en disco, mismo protocolo y un binario nativo para cada plataforma de escritorio principal."
   },
   "theme.AnnouncementBar.closeButtonAriaLabel": {
     "message": "Cerrar"
@@ -582,7 +582,7 @@
     "message": "Dos redes, un cliente"
   },
   "homepage.showcase.networks.lead": {
-    "message": "aMule usa eD2k y Kademlia a la vez, de modo que cada descarga aprovecha tanto peers basados en servidores como peers sin servidor."
+    "message": "aMule utiliza eD2k y Kademlia simultáneamente, de modo que cada descarga aprovecha tanto los pares conectados mediante servidores como los que funcionan sin ellos."
   },
   "homepage.showcase.networks.alt": {
     "message": "Pestaña Redes con la lista de servidores eD2k"
@@ -627,7 +627,7 @@
     "message": "Seguridad y privacidad integradas"
   },
   "homepage.showcase.security.lead": {
-    "message": "Mantén fuera a los peers no deseados y tu identidad a salvo con filtros IP, identificación criptográfica y soporte de proxy."
+    "message": "Impide que se conecten pares no deseados y protege tu identidad mediante filtros IP, identificación criptográfica y compatibilidad con servidores proxy."
   },
   "homepage.showcase.security.alt": {
     "message": "Preferencias de seguridad con las opciones de filtrado IP"
@@ -639,7 +639,7 @@
     "message": "Modo endgame"
   },
   "homepage.features.endgame.desc": {
-    "message": "Cerca del final de una descarga, una fuente rápida toma los bloques que tiene asignados otra mucho más lenta, para que los archivos no se queden atascados al 99% por culpa de un único peer lento."
+    "message": "Cuando una descarga está a punto de finalizar, una fuente rápida se encarga de los bloques asignados a otra mucho más lenta, lo que evita que los archivos se queden atascados al 99 % por culpa de un único par lento."
   },
   "homepage.features.verifyLocalData.title": {
     "message": "Verificar datos locales"
@@ -682,5 +682,8 @@
   },
   "homepage.download.static.link": {
     "message": "Binarios estáticos de Linux"
+  },
+  "homepage.download.apt.link": {
+    "message": "repositorio APT oficial"
   }
 }
