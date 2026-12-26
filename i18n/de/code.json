@@ -4,5 +4,98 @@
   },
   "homepage.download.source.platform": {
     "message": "Selbst kompilieren"
+  },
+  "homepage.download.previous.entry.sourceforge": {
+    "message": "SourceForge"
+  },
+  "homepage.download.source.targz": {
+    "message": ".tar.gz"
+  },
+  "homepage.download.previous.link": {
+    "message": "SourceForge"
+  },
+  "homepage.download.title": {
+    "message": "Herunterladen"
+  },
+  "homepage.download.macos.dmg.label": {
+    "message": "Disk-Image (.dmg)"
+  },
+  "homepage.download.install.link": {
+    "message": "Quickstart-Anleitung"
+  },
+  "homepage.download.pageDescription": {
+    "message": "Lade aMule für Windows, macOS oder Linux herunter oder kompiliere es aus dem Quelltext."
+  },
+  "homepage.download.compile.link": {
+    "message": "Kompilierungsanleitung"
+  },
+  "homepage.features.categories.desc": {
+    "message": "Organisiere Downloads in Kategorien mit eigenen Speicherpfaden und Prioritäten. Wende Regeln pro Kategorie an, um deine Bibliothek automatisch übersichtlich zu halten."
+  },
+  "homepage.features.bandwidthControl.title": {
+    "message": "Bandbreitensteuerung"
+  },
+  "homepage.download.foot.link": {
+    "message": "Seite der neuesten Veröffentlichung"
+  },
+  "homepage.download.linux.os": {
+    "message": "Linux"
+  },
+  "homepage.download.install": {
+    "message": "Die {install} deckt jede Plattform ab, und die {quickstart} führt dich durch die Einrichtung und deinen ersten Download."
+  },
+  "homepage.download.windows.os": {
+    "message": "Windows"
+  },
+  "homepage.download.previous.title": {
+    "message": "Vorherige Versionen"
+  },
+  "homepage.download.macos.platform": {
+    "message": "macOS 11.0+ · Apple Silicon · Intel"
+  },
+  "homepage.features.bandwidthControl.desc": {
+    "message": "Setze feste Grenzen für die Upload- und Download-Geschwindigkeit, die von präzisen Token-Bucket-Limitern eingehalten werden. Begrenze aMule so, dass es niemals deine Internetverbindung auslastet - oder lass es mit voller Geschwindigkeit laufen, wenn du weg bist."
+  },
+  "homepage.download.windows.installer.label": {
+    "message": "Windows-Installer (.exe)"
+  },
+  "homepage.download.windows.portable.label": {
+    "message": "Portable (.zip)"
+  },
+  "homepage.download.macos.os": {
+    "message": "macOS"
+  },
+  "homepage.download.linux.appimage.label": {
+    "message": "AppImage"
+  },
+  "homepage.download.linux.flatpak.label": {
+    "message": "Flatpak"
+  },
+  "homepage.download.macos.dmg.arch": {
+    "message": "Universal2"
+  },
+  "homepage.download.install.guide.link": {
+    "message": "Installationsanleitung"
+  },
+  "homepage.download.previous.entry.github": {
+    "message": "GitHub"
+  },
+  "homepage.download.windows.platform": {
+    "message": "Windows 10 / 11 · x64 · ARM64"
+  },
+  "homepage.download.version.date": {
+    "message": "Veröffentlicht am {date}"
+  },
+  "homepage.download.source.os": {
+    "message": "Quelltext"
+  },
+  "homepage.download.version.changelog": {
+    "message": "Änderungsliste"
+  },
+  "homepage.download.previous.github.link": {
+    "message": "GitHub"
+  },
+  "homepage.download.previous.body": {
+    "message": "Die vorherigen Versionen sind auf {github} und {sourceforge} archiviert."
   }
 }
