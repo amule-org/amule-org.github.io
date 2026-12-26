@@ -334,5 +334,11 @@
   },
   "homepage.features.search.desc": {
     "message": "在 eD2k 服务器（本地和全局）和 Kademlia 节点中搜索。按类型、大小和可用性进行筛选。支持布尔运算符（AND、OR、NOT）。"
+  },
+  "homepage.features.corruptionHandling.desc": {
+    "message": "智能损坏处理程序（ICH）和 AICH 会自动检测并修复损坏的下载分块，无需重新开始下载即可确保文件完整无损。"
+  },
+  "homepage.features.corruptionHandling.title": {
+    "message": "损坏处理"
   }
 }

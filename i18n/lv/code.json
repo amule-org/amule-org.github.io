@@ -621,7 +621,7 @@
     "message": "Piesaiste tīkla saskarnei"
   },
   "homepage.features.interfaceBinding.desc": {
-    "message": "Piesaistiet aMule datplūsmu vienai tīkla saskarnei, piemēram, VPN, lai tā neizplūstu caur noklusējuma maršrutu, kamēr šī saskarne pastāv (nav pieejams BSD)."
+    "message": "Piesaisti aMule datplūsmu vienai tīkla saskarnei, piemēram, VPN, lai tā neizplūstu caur noklusējuma maršrutu, kamēr šī saskarne pastāv (nav pieejams BSD)."
   },
   "homepage.features.appearance.title": {
     "message": "Gaišais un tumšais izskats"

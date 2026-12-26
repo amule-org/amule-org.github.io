@@ -24,7 +24,7 @@
     "message": "注意"
   },
   "homepage.download.foot": {
-    "message": "{release}提供所有下載檔案。{distros}的套件庫也有 aMule，但版本可能較舊。"
+    "message": "可從{release}下載所有檔案。Debian 和 Ubuntu 使用者可從{apt}取得最新版。{distros}的套件庫也有提供 aMule，但版本可能較舊。"
   },
   "homepage.showcase.networks.title": {
     "message": "一個用戶端，兩種網路"
@@ -682,5 +682,8 @@
   },
   "homepage.showcase.remote.lead": {
     "message": "在伺服器或 NAS 上執行 aMule，就能透過桌面程式、瀏覽器或手機管理。"
+  },
+  "homepage.download.apt.link": {
+    "message": "官方 APT 套件庫"
   }
 }
