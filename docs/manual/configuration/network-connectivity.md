@@ -169,6 +169,7 @@ If port 4662 TCP shows "open" but you still receive a Low ID after connecting, t
 
 - **Server overloaded or misconfigured.** Some servers issue Low IDs to all new connections when under heavy load. Disconnect and reconnect to a different server.
 - **ISP filtering port 4662.** Some internet service providers block port 4662 on their network. Change your TCP port to a non-standard value (e.g. something between 1024 and 65535 that is not commonly blocked). Forward the new port on your router.
+- **Carrier-grade NAT (CGNAT).** Some providers share one public IPv4 address between many customers, and then no setting on your router can give you a High ID. To check, compare the WAN address on your router's status page with your public IP address as a website sees it (VPN off). A WAN address between `100.64.0.0` and `100.127.255.255` means your provider uses CGNAT; [this checker](https://whatismyiper.com/cgnat-check) does the comparison. Ask your provider for a public address, or use a VPN that offers port forwarding.
 - **Double NAT.** If your machine is behind two NAT routers (e.g. a home router connected to an ISP's own NAT gateway), port forwarding on your home router alone may not be sufficient. Contact your ISP.
 - **Firewall on the machine.** Ensure no local firewall (`iptables`, `ufw`, Windows Firewall, etc.) is blocking the port even after you opened it in the router.
 
