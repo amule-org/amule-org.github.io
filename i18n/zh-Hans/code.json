@@ -72,7 +72,7 @@
     "message": "提供 Windows 的安装程序及便携版 .zip、macOS 的 Universal2 .dmg、Linux 的 AppImage 和 Flatpak，同时支持 x64 和 ARM64 架构，另外还有为Linux服务器设计的全静态无头二进制文件。"
   },
   "homepage.download.foot": {
-    "message": "所有构建产物均可在 {release} 获取。aMule 也可在 {distros} 的仓库中找到，不过其中的软件包版本可能已过时。"
+    "message": "所有构建产物均可在 {release} 获取。在Debian和Ubuntu平台上，还可以通过{apt}获取最新发行版。aMule 也可在 {distros} 的仓库中找到，不过其中的软件包版本可能已过时。"
   },
   "homepage.features.creditSystem.title": {
     "message": "积分系统"
@@ -340,5 +340,11 @@
   },
   "homepage.features.corruptionHandling.title": {
     "message": "损坏处理"
+  },
+  "homepage.features.creditSystem.desc": {
+    "message": "内置的积分与评分系统会奖励积极上传的用户。分享得越多，评分就越高，下载的速度也就更快。"
+  },
+  "homepage.features.ed2kLinks.desc": {
+    "message": "在浏览器点击 ed2k:// 或 magnet：链接或打开 .emulecollection 文件，即可开始下载。 aMule 会在 Windows、macOS、Linux 和 BSD 上注册为开启这些链接或文件的程序。"
   }
 }

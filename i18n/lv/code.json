@@ -117,7 +117,7 @@
     "message": " {date}"
   },
   "homepage.download.macos.dmg.label": {
-    "message": "Diska attēls (.dmg)"
+    "message": "Diska tēls (.dmg)"
   },
   "homepage.features.languages.title": {
     "message": "Saskarne 37 valodās"
@@ -474,7 +474,7 @@
     "message": "Lasīt vairāk par „{title}”"
   },
   "homepage.features.remoteInterfaces.title": {
-    "message": "Attālinātās vadības saskarnes"
+    "message": "Attālās vadības saskarnes"
   },
   "theme.colorToggle.ariaLabel": {
     "message": "Pārslēgt tumšo un gaišo režīmu (pašlaik: {mode})"
@@ -612,10 +612,10 @@
     "message": "Pēc pieprasījuma atkārtoti aprēķiniet koplietoto datņu jaucējvērtības, lai pārbaudītu, vai dati diskā joprojām ir neskarti."
   },
   "homepage.features.encryptedRemote.title": {
-    "message": "Šifrēta attālinātā vadība"
+    "message": "Šifrēta attālā vadība"
   },
   "homepage.features.encryptedRemote.desc": {
-    "message": "Attālinātās saskarnes šifrē savienojumu ar kodolu, pēc jaunas uzstādīšanas savienojumi tiek pieņemti tikai no vietējā datora, un neveiksmīgi pierakstīšanās mēģinājumi tiek ierobežoti."
+    "message": "Attālās saskarnes šifrē savienojumu ar kodolu, pēc jaunas uzstādīšanas savienojumi tiek pieņemti tikai no vietējā datora, un neveiksmīgi pierakstīšanās mēģinājumi tiek ierobežoti."
   },
   "homepage.features.interfaceBinding.title": {
     "message": "Piesaiste tīkla saskarnei"
@@ -657,7 +657,7 @@
     "message": "Pāriet uz galveno saturu"
   },
   "homepage.features.remoteInterfaces.desc": {
-    "message": "Vadiet aMule no jebkuras vietas: ar vietējo attālināto GUI (amulegui), REST API un mūsdienīgu tīmekļa saskarni pārlūkā (amuleapi), komandrindas rīku (amulecmd) vai veco tīmekļa saskarni (amuleweb)."
+    "message": "Vadiet aMule no jebkuras vietas: ar vietējo attālo GUI (amulegui), REST API un mūsdienīgu tīmekļa saskarni pārlūkā (amuleapi), komandrindas rīku (amulecmd) vai veco tīmekļa saskarni (amuleweb)."
   },
   "homepage.features.corruptionHandling.desc": {
     "message": "Inteliģentā bojājumu apstrāde (ICH) un AICH automātiski atklāj un salabo bojātas lejupielādes daļas, nodrošinot pilnīgas, neskartas datnes bez lejupielādes sākšanas no jauna."
